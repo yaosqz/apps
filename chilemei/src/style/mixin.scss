@@ -1,0 +1,44 @@
+@charset "utf-8";
+
+$blue: #3190e8;
+$bc: #e4e4e4;
+$fc: #fff;
+$green: #3cc51f;
+
+@mixin wh($width, $height) {
+  width: $width;
+  height: $height;
+}
+
+@mixin sc($size, $color) {
+  font-size: $size;
+  color: $color;
+}
+
+@mixin fj($type: space-between) {
+  display: flex;
+  justify-content: $type;
+}
+
+@mixin center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@mixin ct {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@mixin cl {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@mixin borderRadius($radius) {
+  border-radius: $radius;
+}

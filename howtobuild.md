@@ -1,0 +1,44 @@
+# How to build
+
+> 由于uniapp对x86_64架构模拟器的支持有限，因此把基于uniapp开发的应用先构建为H5页面，再用Capacitor打包成APK
+
+## 从uniapp构建H5页面
+
+```bash
+pnpm install
+
+# 此处可能会出现 Warning: Ignored build scripts.
+# 此时需运行以下命令允许运行构建脚本
+pnpm approve-builds
+
+# 在浏览器中实时测试
+pnpm run dev:h5
+
+# build为h5页面
+pnpm build:h5
+```
+
+## 从H5页面构建APP
+
+首先将dist/build/h5目录下的文件复制到一个新的文件夹下的www目录下（这是Capacitor源文件的默认目录，可以随意起名），在此新文件夹（www文件夹的上级）下运行：
+
+```bash
+pnpm init
+
+# 安装 Capacitor 7 (适配 Node 16/18/20)
+pnpm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 @capacitor/app@7
+
+npx cap init # 此时输入初始化信息
+
+npx cap add android
+# 此时在项目目录下已生成android文件夹，可以用android studio build了
+
+# 可选：修改图标，在项目根目录新建assets文件夹，放入logo.png
+pnpm install @capacitor/assets --save-dev
+npx capacitor-assets generate --android
+
+# 每次对www目录下内容修改后同步到Android项目中
+npx cap sync
+```
+
+此时即可用Android Studio打开项目目录下的android文件夹，待加载完成后可进行运行，打包等操作。

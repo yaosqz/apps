@@ -1,0 +1,586 @@
+.container {
+  background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+  min-height: 100vh;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+// 用户头部区域
+.user-header {
+  position: relative;
+  
+  .header-bg {
+    background: linear-gradient(135deg, #d4a574 0%, #c8956a 50%, #b8845a 100%);
+    border-radius: 0 0 32rpx 32rpx;
+    padding: 40rpx 30rpx 30rpx;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+      pointer-events: none;
+    }
+  }
+  
+  .user-profile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30rpx;
+    
+    .user-avatar {
+      width: 80rpx;
+      height: 80rpx;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3rpx solid rgba(255,255,255,0.3);
+      
+      image {
+        width: 100%;
+        height: 100%;
+      }
+    }
+    
+    .user-info {
+      flex: 1;
+      margin-left: 20rpx;
+      
+      .user-name {
+        display: flex;
+        align-items: center;
+        font-size: 32rpx;
+        font-weight: bold;
+        margin-bottom: 8rpx;
+        
+        .vip-badge {
+          background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+          color: white;
+          font-size: 20rpx;
+          padding: 4rpx 12rpx;
+          border-radius: 20rpx;
+          margin-left: 16rpx;
+          font-weight: normal;
+        }
+      }
+      
+      .user-status {
+        display: flex;
+        align-items: center;
+        font-size: 24rpx;
+        opacity: 0.9;
+        
+        .member-label, .login-tip {
+          background: rgba(255,255,255,0.2);
+          padding: 4rpx 12rpx;
+          border-radius: 12rpx;
+          margin-right: 16rpx;
+        }
+        
+        .follow-shop {
+          opacity: 0.8;
+        }
+      }
+    }
+    
+    .header-actions {
+      display: flex;
+      align-items: center;
+      
+      .action-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-left: 30rpx;
+        
+        .emoji-icon {
+          font-size: 40rpx;
+          margin-bottom: 8rpx;
+        }
+        
+        image {
+          width: 40rpx;
+          height: 40rpx;
+          margin-bottom: 8rpx;
+        }
+        
+        text {
+          font-size: 20rpx;
+          opacity: 0.9;
+        }
+      }
+    }
+  }
+  
+  // 会员权益卡片
+  .member-benefits {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30rpx;
+    
+    .benefit-item {
+      flex: 1;
+      background: rgba(255,255,255,0.15);
+      border-radius: 16rpx;
+      padding: 20rpx;
+      margin-right: 20rpx;
+      
+      &:last-child {
+        margin-right: 0;
+      }
+      
+      &.vip-item {
+        position: relative;
+        background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0.1) 100%);
+        
+        .vip-tag {
+          position: absolute;
+          top: -10rpx;
+          right: -10rpx;
+          background: #ffeb3b;
+          color: #333;
+          font-size: 24rpx;
+          font-weight: bold;
+          padding: 8rpx 16rpx;
+          border-radius: 20rpx;
+          box-shadow: 0 4rpx 12rpx rgba(0,0,0,0.2);
+        }
+      }
+      
+      .benefit-title, .vip-title {
+        font-size: 28rpx;
+        font-weight: bold;
+        margin-bottom: 8rpx;
+      }
+      
+      .benefit-desc, .vip-desc {
+        font-size: 22rpx;
+        opacity: 0.8;
+      }
+    }
+  }
+  
+  // 资产信息
+  .assets-info {
+    display: flex;
+    background: rgba(255,255,255,0.15);
+    border-radius: 20rpx;
+    padding: 20rpx 0;
+    margin-bottom: 20rpx;
+    
+    .asset-item {
+      flex: 1;
+      text-align: center;
+      position: relative;
+      
+      &:not(:last-child)::after {
+        content: '';
+        position: absolute;
+        right: 0;
+        top: 20%;
+        bottom: 20%;
+        width: 1rpx;
+        background: rgba(255,255,255,0.3);
+      }
+      
+      &.more-benefits {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        .more-text {
+          font-size: 24rpx;
+          opacity: 0.8;
+        }
+      }
+      
+      .asset-value {
+        display: block;
+        font-size: 28rpx;
+        font-weight: bold;
+        margin-bottom: 8rpx;
+      }
+      
+      .asset-label {
+        font-size: 22rpx;
+        opacity: 0.8;
+      }
+    }
+  }
+  
+  // 优惠券提示
+  .coupon-reminder {
+    display: flex;
+    align-items: center;
+    background: rgba(255,235,59,0.9);
+    color: #333;
+    border-radius: 16rpx;
+    padding: 20rpx;
+    
+    .emoji-icon {
+      font-size: 40rpx;
+      margin-right: 16rpx;
+    }
+    
+    image {
+      width: 40rpx;
+      height: 40rpx;
+      margin-right: 16rpx;
+    }
+    
+    text {
+      flex: 1;
+      font-size: 24rpx;
+    }
+    
+    .use-coupon-btn {
+      background: #2196F3;
+      color: white;
+      border: none;
+      border-radius: 20rpx;
+      padding: 12rpx 24rpx;
+      font-size: 24rpx;
+      margin-left: 16rpx;
+      
+      &::after {
+        border: none;
+      }
+    }
+  }
+}
+
+// 快捷服务区域
+.quick-services {
+  margin: 20rpx 30rpx;
+  
+  .service-grid {
+    background: white;
+    border-radius: 20rpx;
+    overflow: hidden;
+    box-shadow: 0 4rpx 20rpx rgba(0,0,0,0.08);
+    
+    .service-item {
+      display: flex;
+      align-items: center;
+      padding: 30rpx;
+      border-bottom: 1rpx solid #f5f5f5;
+      
+      &:last-child {
+        border-bottom: none;
+      }
+      
+      .service-icon {
+        width: 60rpx;
+        height: 60rpx;
+        margin-right: 20rpx;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        .emoji-icon {
+          font-size: 48rpx;
+        }
+        
+        image {
+          width: 100%;
+          height: 100%;
+          border-radius: 12rpx;
+        }
+      }
+      
+      .service-info {
+        flex: 1;
+        
+        .service-title {
+          font-size: 28rpx;
+          color: #333;
+          font-weight: 500;
+          margin-bottom: 8rpx;
+        }
+        
+        .service-desc {
+          font-size: 24rpx;
+          color: #999;
+        }
+      }
+      
+      .service-action {
+        font-size: 24rpx;
+        color: #2196F3;
+        background: #fff5f0;
+        padding: 8rpx 16rpx;
+        border-radius: 16rpx;
+      }
+    }
+  }
+}
+
+// 领券中心
+.coupon-center {
+  margin: 20rpx 30rpx;
+  
+  .coupon-item {
+    background: linear-gradient(135deg, #2196F3 0%, #64B5F6 100%);
+    border-radius: 20rpx;
+    padding: 20rpx 30rpx;
+    display: flex;
+    align-items: center;
+    color: white;
+    box-shadow: 0 4rpx 20rpx rgba(255,102,0,0.3);
+    
+    .emoji-icon {
+      font-size: 48rpx;
+      margin-right: 20rpx;
+    }
+    
+    image {
+      width: 48rpx;
+      height: 48rpx;
+      margin-right: 20rpx;
+    }
+    
+    .coupon-title {
+      font-size: 28rpx;
+      font-weight: bold;
+      margin-right: 16rpx;
+    }
+    
+    .coupon-desc {
+      flex: 1;
+      font-size: 24rpx;
+      opacity: 0.9;
+    }
+    
+    .claim-btn {
+      background: rgba(255,255,255,0.2);
+      color: white;
+      border: 1rpx solid rgba(255,255,255,0.3);
+      border-radius: 20rpx;
+      padding: 12rpx 24rpx;
+      font-size: 24rpx;
+      
+      &::after {
+        border: none;
+      }
+    }
+  }
+}
+
+// 应用服务区域
+.app-services {
+  margin: 20rpx 30rpx;
+  
+  .service-icons {
+    background: white;
+    border-radius: 20rpx;
+    padding: 40rpx 30rpx;
+    box-shadow: 0 4rpx 20rpx rgba(0,0,0,0.08);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40rpx;
+    
+    .icon-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      
+      .emoji-icon {
+        font-size: 64rpx;
+        margin-bottom: 16rpx;
+      }
+      
+      image {
+        width: 64rpx;
+        height: 64rpx;
+        margin-bottom: 16rpx;
+      }
+      
+      text {
+        font-size: 24rpx;
+        color: #666;
+        text-align: center;
+      }
+    }
+  }
+}
+
+// 推荐内容
+.recommendations {
+  margin: 20rpx 30rpx;
+  
+  .section-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20rpx;
+    
+    .section-title {
+      font-size: 32rpx;
+      font-weight: bold;
+      color: #333;
+      margin-right: 40rpx;
+    }
+    
+    .section-subtitle {
+      font-size: 28rpx;
+      color: #999;
+    }
+  }
+}
+
+// 内容区域
+.content-sections {
+  margin: 0 30rpx;
+  
+  .menu-section {
+    background: white;
+    border-radius: 20rpx;
+    overflow: hidden;
+    box-shadow: 0 4rpx 20rpx rgba(0,0,0,0.08);
+    
+    .menu-item {
+      display: flex;
+      align-items: center;
+      padding: 30rpx;
+      border-bottom: 1rpx solid #f5f5f5;
+      
+      &:last-child {
+        border-bottom: none;
+      }
+      
+      .menu-icon {
+        width: 48rpx;
+        height: 48rpx;
+        margin-right: 20rpx;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        .emoji-icon {
+          font-size: 36rpx;
+        }
+        
+        image {
+          width: 100%;
+          height: 100%;
+        }
+      }
+      
+      .menu-text {
+        flex: 1;
+        font-size: 28rpx;
+        color: #333;
+      }
+      
+      .arrow-right {
+        font-size: 32rpx;
+        color: #ccc;
+      }
+    }
+  }
+}
+
+// 退出登录区域
+.logout-section {
+  margin: 40rpx 30rpx;
+  text-align: center;
+  
+  .logout-btn {
+    background: #f5f5f5;
+    color: #666;
+    border: none;
+    border-radius: 20rpx;
+    padding: 20rpx 60rpx;
+    font-size: 28rpx;
+    
+    &::after {
+      border: none;
+    }
+  }
+}
+
+// 订单状态区域
+.my-orders {
+  background: white;
+  margin: 20rpx 30rpx;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0,0,0,0.08);
+  
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30rpx;
+    
+    .section-title {
+      font-size: 32rpx;
+      font-weight: bold;
+      color: #333;
+    }
+    
+    .view-all {
+      display: flex;
+      align-items: center;
+      color: #999;
+      font-size: 26rpx;
+      
+      .arrow-right {
+        font-size: 32rpx;
+        margin-left: 8rpx;
+        color: #ccc;
+      }
+    }
+  }
+  
+  .order-status {
+    display: flex;
+    justify-content: space-between;
+    
+    .status-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex: 1;
+      
+      .status-icon {
+        position: relative;
+        margin-bottom: 16rpx;
+        
+        .emoji-icon {
+          font-size: 48rpx;
+        }
+        
+        image {
+          width: 60rpx;
+          height: 60rpx;
+        }
+        
+        .status-badge {
+          position: absolute;
+          top: -8rpx;
+          right: -8rpx;
+          background: #2196F3;
+          color: white;
+          font-size: 20rpx;
+          border-radius: 50%;
+          min-width: 32rpx;
+          height: 32rpx;
+          line-height: 32rpx;
+          text-align: center;
+          padding: 0 6rpx;
+          box-shadow: 0 2rpx 8rpx rgba(255,102,0,0.3);
+        }
+      }
+      
+      .status-text {
+        font-size: 24rpx;
+        color: #666;
+      }
+    }
+  }
+}
