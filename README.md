@@ -42,3 +42,34 @@ npx cap sync
 ```
 
 此时即可用Android Studio打开项目目录下的android文件夹，待加载完成后可进行运行，打包等操作。
+
+## 允许HTTP
+
+由于从 Android 9 (API Level 28) 开始系统默认禁用了所有的http流量，而后端回调接口又皆为http协议，因此需要修改应用的配置文件以允许使用http，操作如下：
+
+1. 在Capacitor项目的根目录下的`capacitor.config.json`文件中添加以下注释中包裹的项，例如：
+
+```json
+{
+  "appId": "com.test.jingdian",
+  "appName": "京店",
+  "webDir": "www",
+  // 添加以下内容
+  "android": {
+    "allowMixedContent": true
+  }
+  // 添加以上内容
+}
+```
+
+添加之后使用`npx cap sync`同步项目。
+
+2. 在Android项目的`AndroidManifest.xml`文件的`application`字段中添加以下内容：
+
+```xml
+<!-- AndroidManifest.xml -->
+<application
+    android:usesCleartextTraffic="true"
+    ...>
+    ...</application>
+```
