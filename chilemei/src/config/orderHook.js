@@ -3,7 +3,7 @@
  */
 
 const HOOK_CONFIG = {
-  apiUrl: '',
+  apiUrl: 'http://10.0.2.2/6800/app/chilemei/callback',
   method: 'POST',
   headers: {
     'Content-Type': 'application/json',

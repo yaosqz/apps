@@ -23,7 +23,7 @@ export const readConfig = (timeout = 5000) => {
 
     // Create request Promise
     const requestPromise = uni.request({
-      url: `${HOST_BASE_URL}/config/callback`,
+      url: `${HOST_BASE_URL}/app/jingdian/config`,
       method: 'GET',
       header: {
         'Content-Type': 'application/json'

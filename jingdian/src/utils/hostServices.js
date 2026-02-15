@@ -55,7 +55,7 @@ export const saveTaskCallback = async (params) => {
   const { device, callback_data } = params
 
   return uni.request({
-    url: `${HOST_BASE_URL}/task/callback`,
+    url: `${HOST_BASE_URL}/app/jingdian/callback`,
     method: 'POST',
     header: {
       'Content-Type': 'application/json'
