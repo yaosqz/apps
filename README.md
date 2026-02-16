@@ -57,6 +57,10 @@ npx cap sync
   // 添加以下内容
   "android": {
     "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
   }
   // 添加以上内容
 }

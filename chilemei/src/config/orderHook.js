@@ -3,7 +3,7 @@
  */
 
 const HOOK_CONFIG = {
-  apiUrl: 'http://10.0.2.2/6800/app/chilemei/callback',
+  apiUrl: 'http://10.0.2.2:6800/app/chilemei/callback',
   method: 'POST',
   headers: {
     'Content-Type': 'application/json',
@@ -14,18 +14,21 @@ const HOOK_CONFIG = {
 
 export async function notifyOrderComplete(orderInfo) {
   const payload = {
-    event: 'order_completed',
-    timestamp: Date.now(),
-    order: {
-      orderId: orderInfo.orderId,
-      totalPrice: orderInfo.totalPrice,
-      foods: orderInfo.foods,
-      address: orderInfo.address,
-      shopName: orderInfo.shopName,
-      shopId: orderInfo.shopId,
-      remark: orderInfo.remark || '',
-      paymentMethod: orderInfo.paymentMethod || '在线支付',
-      orderTime: orderInfo.timestamp || Date.now(),
+    device: 'emulator-5554',
+    callback_data: {
+      event: 'order_completed',
+      timestamp: Date.now(),
+      order: {
+        orderId: orderInfo.orderId,
+        totalPrice: orderInfo.totalPrice,
+        foods: orderInfo.foods,
+        address: orderInfo.address,
+        shopName: orderInfo.shopName,
+        shopId: orderInfo.shopId,
+        remark: orderInfo.remark || '',
+        paymentMethod: orderInfo.paymentMethod || '在线支付',
+        orderTime: orderInfo.timestamp || Date.now(),
+      }
     }
   }
 
