@@ -25,13 +25,14 @@ case "$choice" in
 esac
 
 src="./${project}/dist/build/h5"
-dst="./appbuild/${project}/www"
+dst="../appbuild/${project}/www"
 
 if [ ! -d "$src" ]; then
     echo "Source directory not found: $src"
     exit 1
 fi
 
+rm -rf "$dst"
 mkdir -p "$dst"
 cp -r "$src"/* "$dst"
 echo "Synced $project successfully"
