@@ -118,48 +118,56 @@ const mockApiRouter = {
     }
   },
 
-  // Search API - Using Fuse.js for fuzzy search with Chinese support
+  // Search API - Using Fuse.js for fuzzy search with Chinese and English support
   '/search/searchProdPage': (data) => {
-    console.log('data', data)
     const prodName = data.prodName || ''
     const size = parseInt(data.size || 10)
     const current = parseInt(data.current || 1)
-    
+
     let products = mockData.products
-    
-    // If search term is provided, use Fuse.js for fuzzy matching
-    console.log('here', prodName.trim())
+
     if (prodName.trim()) {
-      console.log('here2')
-      
-      console.log('here3')
+      const keyword = prodName.trim().toLowerCase()
+
+      // Fuse.js fuzzy search (handles typos and approximate matches)
       const fuseOptions = {
         keys: [
-          { name: 'prodName', weight: 0.5 },      // Product name has highest weight
-          { name: 'brief', weight: 0.3 },         // Brief description
-          { name: 'content', weight: 0.2 }        // Full content has lower weight
+          { name: 'prodName', weight: 0.4 },
+          { name: 'name_en', weight: 0.3 },
+          { name: 'brief', weight: 0.2 },
+          { name: 'content', weight: 0.1 }
         ],
-        threshold: 0.9,           // Lower = more strict, higher = more fuzzy (0.0 - 1.0)
-        distance: 100,            // Maximum distance for fuzzy matching
-        minMatchCharLength: 1,    // Minimum character length to match
-        ignoreLocation: true,     // Ignore location of match in string
-        useExtendedSearch: false, // Don't need extended search syntax
-        includeScore: true,       // Include match score for sorting
-        shouldSort: true          // Sort by best match
+        threshold: 0.4,
+        distance: 200,
+        minMatchCharLength: 1,
+        ignoreLocation: true,
+        includeScore: true,
+        shouldSort: true
       }
-      
+
       const fuse = new Fuse(mockData.products, fuseOptions)
-      const searchResults = fuse.search(prodName)
-      console.log('searchResults', searchResults)
-      
-      // Extract items from Fuse.js results
-      products = searchResults.map(result => result.item)
+      const fuseResults = fuse.search(prodName)
+      const fuseMatchIds = new Set(fuseResults.map(r => r.item.prodId))
+
+      // Bidirectional substring matching:
+      // 1. keyword is contained in product name/name_en (e.g. "T恤" matches "经典白色T恤")
+      // 2. product name/name_en is contained in keyword (e.g. "经典白色T恤推荐" matches "经典白色T恤")
+      const substringMatches = mockData.products.filter(p => {
+        if (fuseMatchIds.has(p.prodId)) return false
+        const name = (p.prodName || '').toLowerCase()
+        const nameEn = (p.name_en || '').toLowerCase()
+        return name.includes(keyword) || keyword.includes(name) ||
+               nameEn.includes(keyword) || keyword.includes(nameEn)
+      })
+
+      // Merge: Fuse.js results first (sorted by relevance), then substring matches
+      products = [...fuseResults.map(r => r.item), ...substringMatches]
     }
-    
+
     const start = (current - 1) * size
     const end = start + size
     const records = products.slice(start, end)
-    
+
     return {
       records,
       current,

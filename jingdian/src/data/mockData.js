@@ -174,6 +174,7 @@ const mockData = {
     {
       prodId: '1',
       prodName: '经典白色T恤',
+      name_en: 'Classic White T-Shirt',
       price: 89.00,
       pic: '/static/images/items2/unsplash-1521572163474-6864f9cf17ab.jpg',
       imgs: '/static/images/items2/unsplash-1521572163474-6864f9cf17ab.jpg,/static/images/items2/unsplash-1503341504253-dff4815485f1.jpg',
@@ -192,6 +193,7 @@ const mockData = {
     {
       prodId: '2',
       prodName: '运动型透气T恤',
+      name_en: 'Athletic Breathable T-Shirt',
       price: 129.00,
       pic: '/static/images/items2/unsplash-1503341504253-dff4815485f1.jpg',
       imgs: '/static/images/items2/unsplash-1503341504253-dff4815485f1.jpg',
@@ -210,6 +212,7 @@ const mockData = {
     {
       prodId: '3',
       prodName: '黑色基础T恤',
+      name_en: 'Black Basic T-Shirt',
       price: 79.00,
       pic: '/static/images/items2/unsplash-1554568218-0f1715e72254.jpg',
       imgs: '/static/images/items2/unsplash-1554568218-0f1715e72254.jpg',
@@ -228,6 +231,7 @@ const mockData = {
     {
       prodId: '11',
       prodName: 'iPhone 15 Pro',
+      name_en: 'iPhone 15 Pro',
       price: 8999.00,
       pic: '/static/images/items2/unsplash-1695048133142-1a20484d2569.jpg',
       imgs: '/static/images/items2/unsplash-1695048133142-1a20484d2569.jpg,/static/images/items2/unsplash-1592750475338-74b7b21085ab.jpg',
@@ -245,6 +249,7 @@ const mockData = {
     {
       prodId: '12',
       prodName: '现代简约沙发',
+      name_en: 'Modern Minimalist Sofa',
       price: 2888.00,
       pic: '/static/images/items2/unsplash-1586023492125-27b2c045efd7.jpg',
       imgs: '/static/images/items2/unsplash-1586023492125-27b2c045efd7.jpg',
@@ -261,6 +266,7 @@ const mockData = {
     {
       prodId: '13',
       prodName: '保湿面霜套装',
+      name_en: 'Moisturizing Cream Set',
       price: 258.00,
       pic: '/static/images/items2/unsplash-1596462502278-27bfdc403348.jpg',
       imgs: '/static/images/items2/unsplash-1596462502278-27bfdc403348.jpg',
@@ -277,6 +283,7 @@ const mockData = {
     {
       prodId: '5',
       prodName: 'POLO领T恤',
+      name_en: 'POLO Collar T-Shirt',
       price: 199.00,
       pic: '/static/images/items2/unsplash-1489987707025-afc232f7ea0f.jpg',
       imgs: '/static/images/items2/unsplash-1489987707025-afc232f7ea0f.jpg',
@@ -313,6 +320,7 @@ const mockData = {
     {
       prodId: '7',
       prodName: 'V领修身T恤',
+      name_en: 'V-Neck Slim Fit T-Shirt',
       price: 109.00,
       pic: '/static/images/items2/unsplash-1562157873-818bc0726f68.jpg',
       imgs: '/static/images/items2/unsplash-1562157873-818bc0726f68.jpg',
@@ -349,6 +357,7 @@ const mockData = {
     {
       prodId: '9',
       prodName: '反光条运动T恤',
+      name_en: 'Reflective Strip Athletic T-Shirt',
       price: 149.00,
       pic: '/static/images/items2/unsplash-1571945153237-4929e783af4a.jpg',
       imgs: '/static/images/items2/unsplash-1571945153237-4929e783af4a.jpg',
@@ -370,6 +379,7 @@ const mockData = {
     {
       prodId: '14',
       prodName: '运动休闲鞋',
+      name_en: 'Athletic Casual Shoes',
       price: 299.00,
       pic: '/static/images/items2/unsplash-1549298916-b41d501d3772.jpg',
       imgs: '/static/images/items2/unsplash-1549298916-b41d501d3772.jpg',
@@ -386,6 +396,7 @@ const mockData = {
     {
       prodId: '4',
       prodName: '经典白色运动鞋',
+      name_en: 'Classic White Sneakers',
       price: 399.00,
       pic: '/static/images/items2/photo-1460353581641-37baddab0fa2.jpg',
       imgs: '/static/images/items2/photo-1460353581641-37baddab0fa2.jpg',
@@ -411,6 +422,7 @@ const mockData = {
     {
       prodId: '6',
       prodName: '白色休闲板鞋',
+      name_en: 'White Casual Skate Shoes',
       price: 259.00,
       pic: '/static/images/items2/white_casual.jpeg',
       imgs: '/static/images/items2/white_casual.jpeg',
@@ -436,6 +448,7 @@ const mockData = {
     {
       prodId: '10',
       prodName: '白色高帮运动鞋',
+      name_en: 'White High-Top Sneakers',
       price: 459.00,
       pic: '/static/images/items2/white_high.jpeg',
       imgs: '/static/images/items2/white_high.jpeg',
@@ -461,6 +474,7 @@ const mockData = {
     {
       prodId: '15',
       prodName: '蓝牙无线耳机',
+      name_en: 'Bluetooth Wireless Earphones',
       price: 199.00,
       pic: '/static/images/items2/unsplash-1505740420928-5e560c06d30e.jpg',
       imgs: '/static/images/items2/unsplash-1505740420928-5e560c06d30e.jpg',
@@ -477,6 +491,7 @@ const mockData = {
     {
       prodId: '16',
       prodName: '真皮钱包',
+      name_en: 'Genuine Leather Wallet',
       price: 168.00,
       pic: '/static/images/items2/unsplash-1553062407-98eeb64c6a62.jpg',
       imgs: '/static/images/items2/unsplash-1553062407-98eeb64c6a62.jpg',
@@ -493,6 +508,7 @@ const mockData = {
     {
       prodId: '17',
       prodName: '智能手表',
+      name_en: 'Smart Watch',
       price: 1299.00,
       pic: '/static/images/items2/unsplash-1523275335684-37898b6baf30.jpg',
       imgs: '/static/images/items2/unsplash-1523275335684-37898b6baf30.jpg',
@@ -509,6 +525,7 @@ const mockData = {
     {
       prodId: '18',
       prodName: '咖啡机',
+      name_en: 'Coffee Machine',
       price: 899.00,
       pic: '/static/images/items2/unsplash-1495474472287-4d71bcdd2085.jpg',
       imgs: '/static/images/items2/unsplash-1495474472287-4d71bcdd2085.jpg',
@@ -525,6 +542,7 @@ const mockData = {
     {
       prodId: '19',
       prodName: '瑜伽垫',
+      name_en: 'Yoga Mat',
       price: 89.00,
       pic: '/static/images/items2/unsplash-1544367567-0f2fcb009e0b.jpg',
       imgs: '/static/images/items2/unsplash-1544367567-0f2fcb009e0b.jpg',
@@ -560,6 +578,7 @@ const mockData = {
       {
         prodId: '21',
         prodName: '女式复古做旧牛仔连体短裤',
+        name_en: 'Women\'s Vintage Distressed Denim Romper',
         price: 42.99,
         pic: '/static/images/items/images/B0BYD6B3TL.jpg',
         imgs: '/static/images/items/images/B0BYD6B3TL.jpg',
@@ -574,6 +593,7 @@ const mockData = {
       {
         prodId: '22',
         prodName: '男式纯棉短袖睡衣套装',
+        name_en: 'Men\'s Cotton Short Sleeve Pajama Set',
         price: 24.93,
         pic: '/static/images/items/images/B09PB61V78.jpg',
         imgs: '/static/images/items/images/B09PB61V78.jpg',
@@ -588,6 +608,7 @@ const mockData = {
       {
         prodId: '23',
         prodName: '男式短袖战术军装T恤',
+        name_en: 'Men\'s Short Sleeve Tactical Military T-Shirt',
         price: 25.98,
         pic: '/static/images/items/images/B07F36L7RB.jpg',
         imgs: '/static/images/items/images/B07F36L7RB.jpg',
@@ -602,6 +623,7 @@ const mockData = {
       {
         prodId: '24',
         prodName: '男式翻领豹纹短袖衬衫',
+        name_en: 'Men\'s Lapel Leopard Print Short Sleeve Shirt',
         price: 27.99,
         pic: '/static/images/items/images/B0B8Z4VPSN.jpg',
         imgs: '/static/images/items/images/B0B8Z4VPSN.jpg',
@@ -616,6 +638,7 @@ const mockData = {
       {
         prodId: '25',
         prodName: '女式蕾丝花卉鸡尾酒连衣裙',
+        name_en: 'Women\'s Lace Floral Cocktail Dress',
         price: 53.99,
         pic: '/static/images/items/images/B07Y1FVT34.jpg',
         imgs: '/static/images/items/images/B07Y1FVT34.jpg',
@@ -630,6 +653,7 @@ const mockData = {
       {
         prodId: '26',
         prodName: '男式夏威夷花卉提花短袖衬衫',
+        name_en: 'Men\'s Hawaiian Floral Jacquard Short Sleeve Shirt',
         price: 25.99,
         pic: '/static/images/items/images/B0BWFC6ZDJ.jpg',
         imgs: '/static/images/items/images/B0BWFC6ZDJ.jpg',
@@ -644,6 +668,7 @@ const mockData = {
       {
         prodId: '27',
         prodName: '男式蜂窝纹短袖马球衫',
+        name_en: 'Men\'s Honeycomb Textured Short Sleeve Polo Shirt',
         price: 0.0,
         pic: '/static/images/items/images/B09QBLPW6D.jpg',
         imgs: '/static/images/items/images/B09QBLPW6D.jpg',
@@ -658,6 +683,7 @@ const mockData = {
       {
         prodId: '28',
         prodName: '男式Project Rock短袖T恤',
+        name_en: 'Men\'s Project Rock Short Sleeve T-Shirt',
         price: 35.0,
         pic: '/static/images/items/images/B0BLHFFZK6.jpg',
         imgs: '/static/images/items/images/B0BLHFFZK6.jpg',
@@ -672,6 +698,7 @@ const mockData = {
       {
         prodId: '29',
         prodName: '男式古巴瓜亚维拉短袖衬衫',
+        name_en: 'Men\'s Cuban Guayabera Short Sleeve Shirt',
         price: 30.99,
         pic: '/static/images/items/images/B0BX6VSX1N.jpg',
         imgs: '/static/images/items/images/B0BX6VSX1N.jpg',
@@ -686,6 +713,7 @@ const mockData = {
       {
         prodId: '30',
         prodName: '女式方领泡泡袖露背荷叶边连衣裙',
+        name_en: 'Women\'s Square Neck Puff Sleeve Open Back Ruffle Dress',
         price: 38.99,
         pic: '/static/images/items/images/B0B45GNC82.jpg',
         imgs: '/static/images/items/images/B0B45GNC82.jpg',
@@ -700,6 +728,7 @@ const mockData = {
       {
         prodId: '31',
         prodName: 'Kuumba Made 披卡奇花环香水',
+        name_en: 'Kuumba Made Pikake Lei Perfume',
         price: 9.81,
         pic: '/static/images/items/images/B006GOCSSG.jpg',
         imgs: '/static/images/items/images/B006GOCSSG.jpg',
@@ -714,6 +743,7 @@ const mockData = {
       {
         prodId: '32',
         prodName: '工具收纳袋扳手套装',
+        name_en: 'Tool Storage Bag Wrench Set',
         price: 6.36,
         pic: '/static/images/items/images/B08XVQY93Q.jpg',
         imgs: '/static/images/items/images/B08XVQY93Q.jpg',
@@ -728,6 +758,7 @@ const mockData = {
       {
         prodId: '33',
         prodName: '果蔬收纳篮4层堆叠金属丝篮',
+        name_en: 'Fruit and Vegetable Storage Basket 4-Tier Stackable Wire Basket',
         price: 39.97,
         pic: '/static/images/items/images/B0936QF6C5.jpg',
         imgs: '/static/images/items/images/B0936QF6C5.jpg',
@@ -742,6 +773,7 @@ const mockData = {
       {
         prodId: '34',
         prodName: '男式经典棉质正装袜5双装',
+        name_en: 'Men\'s Classic Cotton Dress Socks 5-Pack',
         price: 13.99,
         pic: '/static/images/items/images/B0BGQFL5Y1.jpg',
         imgs: '/static/images/items/images/B0BGQFL5Y1.jpg',
@@ -756,6 +788,7 @@ const mockData = {
       {
         prodId: '35',
         prodName: 'OIGAE可水洗地毯5x7',
+        name_en: 'OIGAE Washable Area Rug 5x7',
         price: 59.99,
         pic: '/static/images/items/images/B0BPHLXSF7.jpg',
         imgs: '/static/images/items/images/B0BPHLXSF7.jpg',
@@ -770,6 +803,7 @@ const mockData = {
       {
         prodId: '36',
         prodName: '女式动能冲击绑带鞋',
+        name_en: 'Women\'s Kinetic Impact Lace-Up Shoes',
         price: 74.95,
         pic: '/static/images/items/images/B09MLW6WG9.jpg',
         imgs: '/static/images/items/images/B09MLW6WG9.jpg',
@@ -784,6 +818,7 @@ const mockData = {
       {
         prodId: '37',
         prodName: '男式步行鞋防滑网球鞋',
+        name_en: 'Men\'s Walking Shoes Non-Slip Tennis Shoes',
         price: 32.99,
         pic: '/static/images/items/images/B0BG4YQ9HN.jpg',
         imgs: '/static/images/items/images/B0BG4YQ9HN.jpg',
@@ -798,6 +833,7 @@ const mockData = {
       {
         prodId: '38',
         prodName: '5件装透明手提袋整理袋',
+        name_en: '5-Pack Clear Tote Bag Organizer',
         price: 31.8,
         pic: '/static/images/items/images/B08KSNZD15.jpg',
         imgs: '/static/images/items/images/B08KSNZD15.jpg',
@@ -812,6 +848,7 @@ const mockData = {
       {
         prodId: '39',
         prodName: '卡影像清洁套件',
+        name_en: 'Camera Cleaning Kit',
         price: 54.99,
         pic: '/static/images/items/images/B08GCXJWWN.jpg',
         imgs: '/static/images/items/images/B08GCXJWWN.jpg',
@@ -826,6 +863,7 @@ const mockData = {
       {
         prodId: '40',
         prodName: 'Crystala过滤器替换装3包装',
+        name_en: 'Crystala Filter Replacement 3-Pack',
         price: 29.99,
         pic: '/static/images/items/images/B087BQ8ZFQ.jpg',
         imgs: '/static/images/items/images/B087BQ8ZFQ.jpg',
@@ -840,6 +878,7 @@ const mockData = {
       {
         prodId: '41',
         prodName: 'Color Fusion眼影盘39色',
+        name_en: 'Color Fusion Eyeshadow Palette 39 Shades',
         price: 9.88,
         pic: '/static/images/items/images/B08QMVR6R7.jpg',
         imgs: '/static/images/items/images/B08QMVR6R7.jpg',
@@ -854,6 +893,7 @@ const mockData = {
       {
         prodId: '42',
         prodName: '女式圆领长袖星星套头毛衣',
+        name_en: 'Women\'s Crew Neck Long Sleeve Star Pullover Sweater',
         price: 18.74,
         pic: '/static/images/items/images/B07WC1HSCR.jpg',
         imgs: '/static/images/items/images/B07WC1HSCR.jpg',
@@ -868,6 +908,7 @@ const mockData = {
       {
         prodId: '43',
         prodName: '素颜粉底液',
+        name_en: 'Natural Look Foundation',
         price: 60.0,
         pic: '/static/images/items/images/B07SYC5Q6J.jpg',
         imgs: '/static/images/items/images/B07SYC5Q6J.jpg',
@@ -882,6 +923,7 @@ const mockData = {
       {
         prodId: '44',
         prodName: '女式羽绒背心',
+        name_en: 'Women\'s Down Vest',
         price: 45.0,
         pic: '/static/images/items/images/B08BCSB43K.jpg',
         imgs: '/static/images/items/images/B08BCSB43K.jpg',
@@ -896,6 +938,7 @@ const mockData = {
       {
         prodId: '45',
         prodName: 'Zojirushi不锈钢马克杯16盎司',
+        name_en: 'Zojirushi Stainless Steel Mug 16oz',
         price: 22.99,
         pic: '/static/images/items/images/B074L3SRMH.jpg',
         imgs: '/static/images/items/images/B074L3SRMH.jpg',
@@ -910,6 +953,7 @@ const mockData = {
       {
         prodId: '46',
         prodName: '女式凉鞋',
+        name_en: 'Women\'s Sandals',
         price: 99.95,
         pic: '/static/images/items/images/B0C3JYNTS3.jpg',
         imgs: '/static/images/items/images/B0C3JYNTS3.jpg',
@@ -924,6 +968,7 @@ const mockData = {
       {
         prodId: '47',
         prodName: 'Seratopical Revolution紧致眼部精华',
+        name_en: 'Seratopical Revolution Firming Eye Serum',
         price: 39.99,
         pic: '/static/images/items/images/B09BDKGVPP.jpg',
         imgs: '/static/images/items/images/B09BDKGVPP.jpg',
@@ -938,6 +983,7 @@ const mockData = {
       {
         prodId: '48',
         prodName: '120件万圣节蝙蝠墙贴',
+        name_en: '120-Piece Halloween Bat Wall Decals',
         price: 4.99,
         pic: '/static/images/items/images/B0B5QFWGQH.jpg',
         imgs: '/static/images/items/images/B0B5QFWGQH.jpg',
@@ -952,6 +998,7 @@ const mockData = {
       {
         prodId: '49',
         prodName: '柔光箱摄影灯套装20x28英寸',
+        name_en: 'Softbox Photography Light Kit 20x28 Inch',
         price: 30.99,
         pic: '/static/images/items/images/B0B76RG7LV.jpg',
         imgs: '/static/images/items/images/B0B76RG7LV.jpg',
@@ -966,6 +1013,7 @@ const mockData = {
       {
         prodId: '50',
         prodName: 'BUILT Gourmet午餐保温袋',
+        name_en: 'BUILT Gourmet Insulated Lunch Bag',
         price: 19.99,
         pic: '/static/images/items/images/B000ECE5WS.jpg',
         imgs: '/static/images/items/images/B000ECE5WS.jpg',
@@ -980,6 +1028,7 @@ const mockData = {
       {
         prodId: '51',
         prodName: '男式GT-1000 11 LITE-Show跑步鞋',
+        name_en: 'Men\'s GT-1000 11 LITE-Show Running Shoes',
         price: 59.95,
         pic: '/static/images/items/images/B0B47W3YWV.jpg',
         imgs: '/static/images/items/images/B0B47W3YWV.jpg',
@@ -994,6 +1043,7 @@ const mockData = {
       {
         prodId: '52',
         prodName: 'FashionTats临时纹身万圣节套装',
+        name_en: 'FashionTats Temporary Tattoos Halloween Set',
         price: 9.5,
         pic: '/static/images/items/images/B08HFNWG5Y.jpg',
         imgs: '/static/images/items/images/B08HFNWG5Y.jpg',
@@ -1008,6 +1058,7 @@ const mockData = {
       {
         prodId: '53',
         prodName: 'Treocho农舍边桌床头柜',
+        name_en: 'Treocho Farmhouse End Table Nightstand',
         price: 65.99,
         pic: '/static/images/items/images/B09NDD1HGC.jpg',
         imgs: '/static/images/items/images/B09NDD1HGC.jpg',
@@ -1022,6 +1073,7 @@ const mockData = {
       {
         prodId: '54',
         prodName: '男式专业舒适木屐',
+        name_en: 'Men\'s Professional Comfort Clogs',
         price: 144.95,
         pic: '/static/images/items/images/B0BQJW57NZ.jpg',
         imgs: '/static/images/items/images/B0BQJW57NZ.jpg',
@@ -1036,6 +1088,7 @@ const mockData = {
       {
         prodId: '55',
         prodName: '女式Osito夹克复古白',
+        name_en: 'Women\'s Osito Jacket Vintage White',
         price: 69.0,
         pic: '/static/images/items/images/B09V3G2212.jpg',
         imgs: '/static/images/items/images/B09V3G2212.jpg',
@@ -1050,6 +1103,7 @@ const mockData = {
       {
         prodId: '56',
         prodName: '男式双囊内裤短腿平角内裤',
+        name_en: 'Men\'s Dual Pouch Boxer Briefs',
         price: 47.01,
         pic: '/static/images/items/images/B0B2WQ4Y5C.jpg',
         imgs: '/static/images/items/images/B0B2WQ4Y5C.jpg',
@@ -1064,6 +1118,7 @@ const mockData = {
       {
         prodId: '57',
         prodName: 'Kate Aspen复古琥珀玻璃茶灯底座4件套',
+        name_en: 'Kate Aspen Vintage Amber Glass Tea Light Holder 4-Piece Set',
         price: 12.0,
         pic: '/static/images/items/images/B09R5W71FG.jpg',
         imgs: '/static/images/items/images/B09R5W71FG.jpg',
@@ -1078,6 +1133,7 @@ const mockData = {
       {
         prodId: '58',
         prodName: 'Athlete Edition跑步训练袜',
+        name_en: 'Athlete Edition Running Training Socks',
         price: 27.0,
         pic: '/static/images/items/images/B0BKWXVDPK.jpg',
         imgs: '/static/images/items/images/B0BKWXVDPK.jpg',
@@ -1092,6 +1148,7 @@ const mockData = {
       {
         prodId: '59',
         prodName: 'Mega-L万圣节派对装饰2件套',
+        name_en: 'Mega-L Halloween Party Decorations 2-Piece Set',
         price: 14.99,
         pic: '/static/images/items/images/B0C5RHMP44.jpg',
         imgs: '/static/images/items/images/B0C5RHMP44.jpg',
@@ -1106,6 +1163,7 @@ const mockData = {
       {
         prodId: '60',
         prodName: 'Alp Trainer 2徒步鞋女式',
+        name_en: 'Alp Trainer 2 Hiking Shoes Women\'s',
         price: 169.95,
         pic: '/static/images/items/images/B09JB928LX.jpg',
         imgs: '/static/images/items/images/B09JB928LX.jpg',
@@ -1120,6 +1178,7 @@ const mockData = {
       {
         prodId: '61',
         prodName: '男式防水水鞋',
+        name_en: 'Men\'s Waterproof Water Shoes',
         price: 14.84,
         pic: '/static/images/items/images/B06X17YNPT.jpg',
         imgs: '/static/images/items/images/B06X17YNPT.jpg',
@@ -1134,6 +1193,7 @@ const mockData = {
       {
         prodId: '62',
         prodName: 'Traditional Medicinals有机排毒茶3包装',
+        name_en: 'Traditional Medicinals Organic Detox Tea 3-Pack',
         price: 15.87,
         pic: '/static/images/items/images/B09CG746X2.jpg',
         imgs: '/static/images/items/images/B09CG746X2.jpg',
@@ -1148,6 +1208,7 @@ const mockData = {
       {
         prodId: '63',
         prodName: 'Sigma 24-70mm f/2.8 DG DN Art镜头',
+        name_en: 'Sigma 24-70mm f/2.8 DG DN Art Lens',
         price: 1099.0,
         pic: '/static/images/items/images/B082YJ5VSZ.jpg',
         imgs: '/static/images/items/images/B082YJ5VSZ.jpg',
@@ -1162,6 +1223,7 @@ const mockData = {
       {
         prodId: '64',
         prodName: 'Dove止汗露棒装4件装女式',
+        name_en: 'Dove Antiperspirant Stick 4-Pack Women\'s',
         price: 21.45,
         pic: '/static/images/items/images/B08VY45NHQ.jpg',
         imgs: '/static/images/items/images/B08VY45NHQ.jpg',
@@ -1176,6 +1238,7 @@ const mockData = {
       {
         prodId: '65',
         prodName: '女式运动鞋',
+        name_en: 'Women\'s Athletic Shoes',
         price: 98.98,
         pic: '/static/images/items/images/B08PFGTDQP.jpg',
         imgs: '/static/images/items/images/B08PFGTDQP.jpg',
@@ -1190,6 +1253,7 @@ const mockData = {
       {
         prodId: '66',
         prodName: '男式橙色动漫拖鞋',
+        name_en: 'Men\'s Orange Anime Slippers',
         price: 37.99,
         pic: '/static/images/items/images/B0BZLT9697.jpg',
         imgs: '/static/images/items/images/B0BZLT9697.jpg',
@@ -1204,6 +1268,7 @@ const mockData = {
       {
         prodId: '67',
         prodName: 'Dell Inspiron 3020台式电脑',
+        name_en: 'Dell Inspiron 3020 Desktop Computer',
         price: 1349.98,
         pic: '/static/images/items/images/B0BHMVN7VD.jpg',
         imgs: '/static/images/items/images/B0BHMVN7VD.jpg',
@@ -1218,6 +1283,7 @@ const mockData = {
       {
         prodId: '68',
         prodName: '女式运动文胸背心瑜伽上衣',
+        name_en: 'Women\'s Sports Bra Tank Top Yoga Top',
         price: 26.99,
         pic: '/static/images/items/images/B09J4RQXQH.jpg',
         imgs: '/static/images/items/images/B09J4RQXQH.jpg',
@@ -1232,6 +1298,7 @@ const mockData = {
       {
         prodId: '69',
         prodName: 'IVWOXO熏香底座方形',
+        name_en: 'IVWOXO Incense Holder Square',
         price: 9.99,
         pic: '/static/images/items/images/B0C7P8DBYB.jpg',
         imgs: '/static/images/items/images/B0C7P8DBYB.jpg',
@@ -1246,6 +1313,7 @@ const mockData = {
       {
         prodId: '70',
         prodName: '女式棉质迷你斜挎背包',
+        name_en: 'Women\'s Cotton Mini Crossbody Backpack',
         price: 50.0,
         pic: '/static/images/items/images/B07TXG4R6G.jpg',
         imgs: '/static/images/items/images/B07TXG4R6G.jpg',
@@ -1260,6 +1328,7 @@ const mockData = {
       {
         prodId: '71',
         prodName: 'Advancer攀岩鞋',
+        name_en: 'Advancer Climbing Shoes',
         price: 109.95,
         pic: '/static/images/items/images/B0BTN5WZ5T.jpg',
         imgs: '/static/images/items/images/B0BTN5WZ5T.jpg',
@@ -1274,6 +1343,7 @@ const mockData = {
       {
         prodId: '72',
         prodName: 'Lenovo IdeaPad Slim 9i 14英寸4K触摸屏笔记本',
+        name_en: 'Lenovo IdeaPad Slim 9i 14-Inch 4K Touchscreen Laptop',
         price: 859.0,
         pic: '/static/images/items/images/B09MNW21S6.jpg',
         imgs: '/static/images/items/images/B09MNW21S6.jpg',
@@ -1288,6 +1358,7 @@ const mockData = {
       {
         prodId: '73',
         prodName: '女式Seager-STAT贝壳领便鞋',
+        name_en: 'Women\'s Seager-STAT Scalloped Collar Loafers',
         price: 46.31,
         pic: '/static/images/items/images/B079JJXRNV.jpg',
         imgs: '/static/images/items/images/B079JJXRNV.jpg',
@@ -1302,6 +1373,7 @@ const mockData = {
       {
         prodId: '74',
         prodName: '男式260 Tech紧身裤',
+        name_en: 'Men\'s 260 Tech Leggings',
         price: 105.0,
         pic: '/static/images/items/images/B078W6QCFC.jpg',
         imgs: '/static/images/items/images/B078W6QCFC.jpg',
@@ -1316,6 +1388,7 @@ const mockData = {
       {
         prodId: '75',
         prodName: '女式尖头细跟高跟鞋',
+        name_en: 'Women\'s Pointed Toe Stiletto Heels',
         price: 42.98,
         pic: '/static/images/items/images/B0BHW3SDSM.jpg',
         imgs: '/static/images/items/images/B0BHW3SDSM.jpg',
@@ -1330,6 +1403,7 @@ const mockData = {
       {
         prodId: '76',
         prodName: 'Lofaris拉美传统月派对横幅背景',
+        name_en: 'Lofaris Hispanic Heritage Month Party Banner Backdrop',
         price: 11.99,
         pic: '/static/images/items/images/B0CDX7LHST.jpg',
         imgs: '/static/images/items/images/B0CDX7LHST.jpg',
@@ -1344,6 +1418,7 @@ const mockData = {
       {
         prodId: '77',
         prodName: '女式Soft 7单色2.0运动鞋',
+        name_en: 'Women\'s Soft 7 Monochrome 2.0 Sneakers',
         price: 169.95,
         pic: '/static/images/items/images/B09RQ55FPW.jpg',
         imgs: '/static/images/items/images/B09RQ55FPW.jpg',
@@ -1358,6 +1433,7 @@ const mockData = {
       {
         prodId: '78',
         prodName: 'flyorigin超高清桌面折叠化妆镜',
+        name_en: 'flyorigin Ultra HD Tabletop Folding Makeup Mirror',
         price: 6.89,
         pic: '/static/images/items/images/B0BJDC3VZG.jpg',
         imgs: '/static/images/items/images/B0BJDC3VZG.jpg',
@@ -1372,6 +1448,7 @@ const mockData = {
       {
         prodId: '79',
         prodName: '男式FuelCell Rebel Tr V1跑步鞋',
+        name_en: 'Men\'s FuelCell Rebel Tr V1 Running Shoes',
         price: 0.0,
         pic: '/static/images/items/images/B09YBSKZGL.jpg',
         imgs: '/static/images/items/images/B09YBSKZGL.jpg',
@@ -1386,6 +1463,7 @@ const mockData = {
       {
         prodId: '80',
         prodName: 'Tovolo球形冰模2件套',
+        name_en: 'Tovolo Sphere Ice Mold 2-Piece Set',
         price: 11.99,
         pic: '/static/images/items/images/B007ACTN54.jpg',
         imgs: '/static/images/items/images/B007ACTN54.jpg',
@@ -1400,6 +1478,7 @@ const mockData = {
       {
         prodId: '81',
         prodName: '女式Tucson拖鞋',
+        name_en: 'Women\'s Tucson Slippers',
         price: 59.66,
         pic: '/static/images/items/images/B07P6M9491.jpg',
         imgs: '/static/images/items/images/B07P6M9491.jpg',
@@ -1414,6 +1493,7 @@ const mockData = {
       {
         prodId: '82',
         prodName: '女式方头露趾细跟凉鞋',
+        name_en: 'Women\'s Square Toe Open Toe Stiletto Sandals',
         price: 39.98,
         pic: '/static/images/items/images/B0BK11Q35J.jpg',
         imgs: '/static/images/items/images/B0BK11Q35J.jpg',
@@ -1428,6 +1508,7 @@ const mockData = {
       {
         prodId: '83',
         prodName: 'Black People防晒霜SPF 30',
+        name_en: 'Black People Sunscreen SPF 30',
         price: 15.99,
         pic: '/static/images/items/images/B0CGM4WGK1.jpg',
         imgs: '/static/images/items/images/B0CGM4WGK1.jpg',
@@ -1442,6 +1523,7 @@ const mockData = {
       {
         prodId: '84',
         prodName: 'CYUREAY女式转换双肩包',
+        name_en: 'CYUREAY Women\'s Convertible Backpack',
         price: 23.69,
         pic: '/static/images/items/images/B08MJPHB9R.jpg',
         imgs: '/static/images/items/images/B08MJPHB9R.jpg',
@@ -1456,6 +1538,7 @@ const mockData = {
       {
         prodId: '85',
         prodName: '男式四分之一拉链针织毛衣',
+        name_en: 'Men\'s Quarter-Zip Knit Sweater',
         price: 36.99,
         pic: '/static/images/items/images/B09B7D6ZM6.jpg',
         imgs: '/static/images/items/images/B09B7D6ZM6.jpg',
@@ -1470,6 +1553,7 @@ const mockData = {
       {
         prodId: '86',
         prodName: 'ONE WALL浮动相框11x14英寸',
+        name_en: 'ONE WALL Floating Picture Frame 11x14 Inch',
         price: 18.99,
         pic: '/static/images/items/images/B07SKDMDYR.jpg',
         imgs: '/static/images/items/images/B07SKDMDYR.jpg',
@@ -1484,6 +1568,7 @@ const mockData = {
       {
         prodId: '87',
         prodName: '女式Songfish船鞋',
+        name_en: 'Women\'s Songfish Boat Shoes',
         price: 53.87,
         pic: '/static/images/items/images/B00ZWBOS2I.jpg',
         imgs: '/static/images/items/images/B00ZWBOS2I.jpg',
@@ -1498,6 +1583,7 @@ const mockData = {
       {
         prodId: '88',
         prodName: '干眼眼罩热敷眼枕',
+        name_en: 'Dry Eye Mask Heated Eye Compress',
         price: 14.99,
         pic: '/static/images/items/images/B0C4M8L9KL.jpg',
         imgs: '/static/images/items/images/B0C4M8L9KL.jpg',
@@ -1512,6 +1598,7 @@ const mockData = {
       {
         prodId: '89',
         prodName: '不锈钢网茶球2.1英寸2件装',
+        name_en: 'Stainless Steel Mesh Tea Ball 2.1 Inch 2-Pack',
         price: 4.79,
         pic: '/static/images/items/images/B0793PKTP1.jpg',
         imgs: '/static/images/items/images/B0793PKTP1.jpg',
@@ -1526,6 +1613,7 @@ const mockData = {
       {
         prodId: '90',
         prodName: 'Shankara抗衰老维C精华',
+        name_en: 'Shankara Anti-Aging Vitamin C Serum',
         price: 74.99,
         pic: '/static/images/items/images/B00175XOL4.jpg',
         imgs: '/static/images/items/images/B00175XOL4.jpg',
@@ -1540,6 +1628,7 @@ const mockData = {
       {
         prodId: '91',
         prodName: 'Clinique Even Better粉底液SPF15',
+        name_en: 'Clinique Even Better Foundation SPF 15',
         price: 29.87,
         pic: '/static/images/items/images/B018NWFVW8.jpg',
         imgs: '/static/images/items/images/B018NWFVW8.jpg',
@@ -1554,6 +1643,7 @@ const mockData = {
       {
         prodId: '92',
         prodName: 'Thermaltake AH-360水冷游戏台式机',
+        name_en: 'Thermaltake AH-360 Liquid Cooled Gaming Desktop',
         price: 1607.39,
         pic: '/static/images/items/images/B09FYNSYBX.jpg',
         imgs: '/static/images/items/images/B09FYNSYBX.jpg',
@@ -1568,6 +1658,7 @@ const mockData = {
       {
         prodId: '93',
         prodName: 'Floating Projector投影仪壁挂DVD架',
+        name_en: 'Floating Projector Wall Mount DVD Shelf',
         price: 25.99,
         pic: '/static/images/items/images/B0BQHG55N2.jpg',
         imgs: '/static/images/items/images/B0BQHG55N2.jpg',
@@ -1582,6 +1673,7 @@ const mockData = {
       {
         prodId: '94',
         prodName: 'Primode圣诞树收纳袋',
+        name_en: 'Primode Christmas Tree Storage Bag',
         price: 29.95,
         pic: '/static/images/items/images/B07MLTD5G8.jpg',
         imgs: '/static/images/items/images/B07MLTD5G8.jpg',
@@ -1596,6 +1688,7 @@ const mockData = {
       {
         prodId: '95',
         prodName: '男式ARV 2人字拖',
+        name_en: 'Men\'s ARV 2 Flip Flops',
         price: 44.95,
         pic: '/static/images/items/images/B07GPRK42N.jpg',
         imgs: '/static/images/items/images/B07GPRK42N.jpg',
@@ -1610,6 +1703,7 @@ const mockData = {
       {
         prodId: '96',
         prodName: 'Acer Aspire 5 A515-45-R8K1超薄笔记本',
+        name_en: 'Acer Aspire 5 A515-45-R8K1 Slim Laptop',
         price: 564.0,
         pic: '/static/images/items/images/B09J1L84Q3.jpg',
         imgs: '/static/images/items/images/B09J1L84Q3.jpg',
@@ -1624,6 +1718,7 @@ const mockData = {
       {
         prodId: '97',
         prodName: 'IUNIK Beta-Glucan轻质无粘保湿乳液',
+        name_en: 'IUNIK Beta-Glucan Lightweight Non-Sticky Moisturizing Lotion',
         price: 14.99,
         pic: '/static/images/items/images/B07NMFBQG5.jpg',
         imgs: '/static/images/items/images/B07NMFBQG5.jpg',
@@ -1638,6 +1733,7 @@ const mockData = {
       {
         prodId: '98',
         prodName: 'Luggage Travel旅行杯架',
+        name_en: 'Luggage Travel Cup Holder',
         price: 11.59,
         pic: '/static/images/items/images/B0C7GVD2MK.jpg',
         imgs: '/static/images/items/images/B0C7GVD2MK.jpg',
@@ -1652,6 +1748,7 @@ const mockData = {
       {
         prodId: '99',
         prodName: 'Ball Secure-Grip罐子提升器',
+        name_en: 'Ball Secure-Grip Jar Lifter',
         price: 13.97,
         pic: '/static/images/items/images/B004QEAQ4G.jpg',
         imgs: '/static/images/items/images/B004QEAQ4G.jpg',
@@ -1666,6 +1763,7 @@ const mockData = {
       {
         prodId: '100',
         prodName: 'Camera Backpack相机背包防风雨',
+        name_en: 'Camera Backpack Weatherproof',
         price: 94.99,
         pic: '/static/images/items/images/B093X4KNQW.jpg',
         imgs: '/static/images/items/images/B093X4KNQW.jpg',
@@ -1680,6 +1778,7 @@ const mockData = {
       {
         prodId: '101',
         prodName: '无糖可乐（瓶装）',
+        name_en: 'Sugar-Free Cola (Bottle)',
         price: 3.50,
         pic: '/static/images/items2/cola_no_sugar.jpeg',
         imgs: '/static/images/items2/cola_no_sugar.jpeg',
@@ -1697,6 +1796,7 @@ const mockData = {
       {
         prodId: '102',
         prodName: '无糖可乐（罐装）',
+        name_en: 'Sugar-Free Cola (Can)',
         price: 3.00,
         pic: '/static/images/items2/cola_no_sugar_can.jpeg',
         imgs: '/static/images/items2/cola_no_sugar_can.jpeg',
@@ -1714,6 +1814,7 @@ const mockData = {
       {
         prodId: '103',
         prodName: '经典可乐（瓶装）',
+        name_en: 'Classic Cola (Bottle)',
         price: 3.50,
         pic: '/static/images/items2/cola_with_sugar1.jpeg',
         imgs: '/static/images/items2/cola_with_sugar1.jpeg,/static/images/items2/cola_with_sugar2.webp',
@@ -1731,6 +1832,7 @@ const mockData = {
       {
         prodId: '104',
         prodName: '经典可乐（罐装）',
+        name_en: 'Classic Cola (Can)',
         price: 3.00,
         pic: '/static/images/items2/cola_with_sugar_can.jpeg',
         imgs: '/static/images/items2/cola_with_sugar_can.jpeg',
