@@ -1920,7 +1920,421 @@ const mockData = {
           { skuId: '104001', skuName: '单罐', price: 3.00, stocks: 700, properties: '规格:单罐' },
           { skuId: '104002', skuName: '1整箱（24罐）', price: 68.00, stocks: 130, properties: '规格:1整箱' }
         ]
-      }
+      },
+      {
+      prodId: '201',
+      prodName: 'MacBook Pro',
+      name_en: 'MacBook Pro',
+      price: 12999.0,
+      pic: '/static/images/items3/macbook_pro.jpg',
+      imgs: '/static/images/items3/macbook_pro.jpg',
+      brief: '强劲芯片，专业首选',
+      content: '<p>搭载最新系列强劲芯片，为您提供卓越的性能体验。无论是视频剪辑、3D渲染还是日常办公，都能轻松应对。色彩更鲜艳，细节更丰富的视网膜显示屏让您的工作更加出色。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 962,
+      positiveRating: 88,
+      skuList: [
+        { skuId: '201001', skuName: '14英寸 M3 8G 512G', price: 12999.0, stocks: 674, properties: '规格:14英寸 M3 8G 512G' }
+      ]
+    },
+    {
+      prodId: '202',
+      prodName: '超微2U服务器导轨',
+      name_en: 'Supermicro 2U Server Rail Kit',
+      price: 200.0,
+      pic: '/static/images/items3/supermicro_2u_server_rail_kit.jpg',
+      imgs: '/static/images/items3/supermicro_2u_server_rail_kit.jpg',
+      brief: '稳固耐用，精准匹配',
+      content: '<p>原装高品质服务器机架导轨，采用高强度钢材制造，承重力强，安装简便，完美适配标准机柜，确保您的设备安全稳定运行。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 2303,
+      positiveRating: 91,
+      skuList: [
+        { skuId: '202001', skuName: '2U', price: 200.0, stocks: 779, properties: '规格:2U' }
+      ]
+    },
+    {
+      prodId: '203',
+      prodName: 'IPMI串口转USB调试线',
+      name_en: 'IPMI Serial-to-USB Debug Cable',
+      price: 49.0,
+      pic: '/static/images/items3/ipmi_serial_to_usb_debug_cable.jpg',
+      imgs: '/static/images/items3/ipmi_serial_to_usb_debug_cable.jpg',
+      brief: '稳定传输，即插即用',
+      content: '<p>高品质调试线，内置高性能芯片，支持多种操作系统，即插即用，是服务器维护、设备调试和工程作业的必备工具。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 1193,
+      positiveRating: 99,
+      skuList: [
+        { skuId: '203001', skuName: '标准线 1.5米', price: 49.0, stocks: 248, properties: '规格:标准线 1.5米' }
+      ]
+    },
+    {
+      prodId: '204',
+      prodName: '心相印纸巾',
+      name_en: 'Hearttex Facial Tissue',
+      price: 39.0,
+      pic: '/static/images/items3/hearttex_facial_tissue.jpg',
+      imgs: '/static/images/items3/hearttex_facial_tissue.jpg',
+      brief: '柔软亲肤，湿水不破',
+      content: '<p>精选优质原生木浆，多层加厚设计，触感柔软细腻。湿水不易破，无添加荧光增白剂，给您和家人带来最安心的日常呵护。</p>',
+      categoryId: 304,
+      shopId: 1,
+      praiseNumber: 4517,
+      positiveRating: 89,
+      skuList: [
+        { skuId: '204001', skuName: '茶语丝享3层120抽x24包', price: 39.0, stocks: 124, properties: '规格:茶语丝享3层120抽x24包' }
+      ]
+    },
+    {
+      prodId: '205',
+      prodName: '维达纸巾',
+      name_en: 'Vinda Facial Tissue',
+      price: 45.0,
+      pic: '/static/images/items3/vinda_facial_tissue.jpg',
+      imgs: '/static/images/items3/vinda_facial_tissue.jpg',
+      brief: '柔软亲肤，湿水不破',
+      content: '<p>精选优质原生木浆，多层加厚设计，触感柔软细腻。湿水不易破，无添加荧光增白剂，给您和家人带来最安心的日常呵护。</p>',
+      categoryId: 304,
+      shopId: 1,
+      praiseNumber: 3506,
+      positiveRating: 88,
+      skuList: [
+        { skuId: '205001', skuName: '立体美4层90抽x20包', price: 45.0, stocks: 624, properties: '规格:立体美4层90抽x20包' }
+      ]
+    },
+    {
+      prodId: '206',
+      prodName: '得宝纸巾',
+      name_en: 'Tempo Facial Tissue',
+      price: 59.0,
+      pic: '/static/images/items3/tempo_facial_tissue.jpg',
+      imgs: '/static/images/items3/tempo_facial_tissue.jpg',
+      brief: '柔软亲肤，湿水不破',
+      content: '<p>精选优质原生木浆，多层加厚设计，触感柔软细腻。湿水不易破，无添加荧光增白剂，给您和家人带来最安心的日常呵护。</p>',
+      categoryId: 304,
+      shopId: 1,
+      praiseNumber: 817,
+      positiveRating: 91,
+      skuList: [
+        { skuId: '206001', skuName: '天然无香4层90抽x18包', price: 59.0, stocks: 50, properties: '规格:天然无香4层90抽x18包' }
+      ]
+    },
+    {
+      prodId: '207',
+      prodName: '三只松鼠坚果零食套餐',
+      name_en: 'Three Squirrels Nut Snack Pack',
+      price: 88.0,
+      pic: '/static/images/items3/three_squirrels_nut_snack_pack.jpg',
+      imgs: '/static/images/items3/three_squirrels_nut_snack_pack.jpg',
+      brief: '美味解馋，休闲必备',
+      content: '<p>精选优质原料，精心制作而成。口感丰富，回味无穷。无论是熬夜追剧、好友聚会还是办公室下午茶，都是您的绝佳伴侣。</p>',
+      categoryId: 302,
+      shopId: 1,
+      praiseNumber: 267,
+      positiveRating: 96,
+      skuList: [
+        { skuId: '207001', skuName: '每日坚果30天量装', price: 88.0, stocks: 258, properties: '规格:每日坚果30天量装' },
+        { skuId: '207002', skuName: '巨型零食大礼包', price: 128.0, stocks: 537, properties: '规格:巨型零食大礼包' }
+      ]
+    },
+    {
+      prodId: '208',
+      prodName: '可乐饼干零食套餐',
+      name_en: 'Cola and Cookie Snack Combo/Packs',
+      price: 35.0,
+      pic: '/static/images/items3/cola_and_cookie_snack_combo.jpg',
+      imgs: '/static/images/items3/cola_and_cookie_snack_combo.jpg',
+      brief: '美味解馋，休闲必备',
+      content: '<p>精选优质原料，精心制作而成。口感丰富，回味无穷。无论是熬夜追剧、好友聚会还是办公室下午茶，都是您的绝佳伴侣。</p>',
+      categoryId: 302,
+      shopId: 1,
+      praiseNumber: 4514,
+      positiveRating: 94,
+      skuList: [
+        { skuId: '208001', skuName: '休闲组合装', price: 35.0, stocks: 223, properties: '规格:休闲组合装' }
+      ]
+    },
+    {
+      prodId: '209',
+      prodName: '小包装可乐',
+      name_en: 'Small cola pack',
+      price: 18.0,
+      pic: '/static/images/items3/mini_cola_cans.jpg',
+      imgs: '/static/images/items3/mini_cola_cans.jpg',
+      brief: '美味解馋，休闲必备',
+      content: '<p>精选优质原料，精心制作而成。口感丰富，回味无穷。无论是熬夜追剧、好友聚会还是办公室下午茶，都是您的绝佳伴侣。</p>',
+      categoryId: 302,
+      shopId: 1,
+      praiseNumber: 3729,
+      positiveRating: 97,
+      skuList: [
+        { skuId: '209001', skuName: '迷你罐 200ml x 6瓶', price: 18.0, stocks: 245, properties: '规格:迷你罐 200ml x 6瓶' }
+      ]
+    },
+    {
+      prodId: '210',
+      prodName: '家用清洁剂',
+      name_en: 'Household Multi-Purpose Cleaner',
+      price: 25.0,
+      pic: '/static/images/items3/household_multi_purpose_cleaner.jpg',
+      imgs: '/static/images/items3/household_multi_purpose_cleaner.jpg',
+      brief: '强力去污，温和不伤手',
+      content: '<p>采用全新环保配方，深层清洁，能有效去除各种顽固污渍，同时成分温和不伤手。散发清新自然香气，让您的家居环境焕然一新。</p>',
+      categoryId: 304,
+      shopId: 1,
+      praiseNumber: 103,
+      positiveRating: 100,
+      skuList: [
+        { skuId: '210001', skuName: '500ml装', price: 25.0, stocks: 304, properties: '规格:500ml装' }
+      ]
+    },
+    {
+      prodId: '211',
+      prodName: '女士黑色软底鞋',
+      name_en: 'Women\'s Black Soft-Soled Shoes',
+      price: 89.0,
+      pic: '/static/images/items3/women_s_black_soft_soled_shoes.jpg',
+      imgs: '/static/images/items3/women_s_black_soft_soled_shoes.jpg',
+      brief: '舒适软底，百搭时尚',
+      content: '<p>精选优质透气材质，结合人体工学设计，柔软舒适不磨脚，久走不累。经典百搭款式，轻松搭配各种服饰，展现您的独特魅力。</p>',
+      categoryId: 103,
+      shopId: 1,
+      praiseNumber: 3512,
+      positiveRating: 93,
+      skuList: [
+        { skuId: '211001', skuName: '40码', price: 89.0, stocks: 183, properties: '规格:40码' }
+      ]
+    },
+    {
+      prodId: '212',
+      prodName: '精品大米',
+      name_en: 'Premium White Rice',
+      price: 65.0,
+      pic: '/static/images/items3/premium_white_rice.jpg',
+      imgs: '/static/images/items3/premium_white_rice.jpg',
+      brief: '颗粒饱满，米香浓郁',
+      content: '<p>产自优质水稻核心种植区，日照充足，水源纯净。煮出的米饭晶莹剔透，软糯香甜，满口留香，让您和家人爱上每一顿饭。</p>',
+      categoryId: 302,
+      shopId: 1,
+      praiseNumber: 1323,
+      positiveRating: 91,
+      skuList: [
+        { skuId: '212001', skuName: '东北长粒香米 10kg装', price: 65.0, stocks: 304, properties: '规格:东北长粒香米 10kg装' }
+      ]
+    },
+    {
+      prodId: '213',
+      prodName: '辣条零食套装',
+      name_en: 'Spicy Gluten Snack Pack (Latiao)',
+      price: 19.0,
+      pic: '/static/images/items3/spicy_gluten_snack_pack_latiao.jpg',
+      imgs: '/static/images/items3/spicy_gluten_snack_pack_latiao.jpg',
+      brief: '美味解馋，休闲必备',
+      content: '<p>精选优质原料，精心制作而成。口感丰富，回味无穷。无论是熬夜追剧、好友聚会还是办公室下午茶，都是您的绝佳伴侣。</p>',
+      categoryId: 302,
+      shopId: 1,
+      praiseNumber: 887,
+      positiveRating: 89,
+      skuList: [
+        { skuId: '213001', skuName: '经典辣条混合装 500g', price: 19.0, stocks: 364, properties: '规格:经典辣条混合装 500g' }
+      ]
+    },
+    {
+      prodId: '214',
+      prodName: '方便面套装',
+      name_en: 'Instant Noodles Variety Pack',
+      price: 29.0,
+      pic: '/static/images/items3/instant_noodles_variety_pack.jpg',
+      imgs: '/static/images/items3/instant_noodles_variety_pack.jpg',
+      brief: '美味解馋，休闲必备',
+      content: '<p>精选优质原料，精心制作而成。口感丰富，回味无穷。无论是熬夜追剧、好友聚会还是办公室下午茶，都是您的绝佳伴侣。</p>',
+      categoryId: 302,
+      shopId: 1,
+      praiseNumber: 842,
+      positiveRating: 93,
+      skuList: [
+        { skuId: '214001', skuName: '康师傅红烧牛肉面 5连包x2', price: 29.0, stocks: 409, properties: '规格:康师傅红烧牛肉面 5连包x2' }
+      ]
+    },
+    {
+      prodId: '215',
+      prodName: '薯片零食套餐',
+      name_en: 'Potato Chips Snack Combo',
+      price: 39.0,
+      pic: '/static/images/items3/potato_chips_snack_combo.jpg',
+      imgs: '/static/images/items3/potato_chips_snack_combo.jpg',
+      brief: '美味解馋，休闲必备',
+      content: '<p>精选优质原料，精心制作而成。口感丰富，回味无穷。无论是熬夜追剧、好友聚会还是办公室下午茶，都是您的绝佳伴侣。</p>',
+      categoryId: 302,
+      shopId: 1,
+      praiseNumber: 2216,
+      positiveRating: 100,
+      skuList: [
+        { skuId: '215001', skuName: '乐事多口味大礼包 10包', price: 39.0, stocks: 372, properties: '规格:乐事多口味大礼包 10包' }
+      ]
+    },
+    {
+      prodId: '216',
+      prodName: '游戏键盘',
+      name_en: 'Gaming Keyboard',
+      price: 49.0,
+      pic: '/static/images/items3/gaming_keyboard.jpg',
+      imgs: '/static/images/items3/gaming_keyboard.jpg',
+      brief: '电竞级体验，精准操控',
+      content: '<p>专为极客与游戏玩家打造，提供极速响应和精准定位。人体工学设计，长时间使用不疲劳。炫酷外观与强悍性能，点燃您的数字激情。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 3813,
+      positiveRating: 96,
+      skuList: [
+        { skuId: '216001', skuName: '104键 混彩背光版', price: 49.0, stocks: 64, properties: '规格:104键 混彩背光版' }
+      ]
+    },
+    {
+      prodId: '217',
+      prodName: '小米游戏本',
+      name_en: 'Xiaomi Gaming Laptop',
+      price: 7499.0,
+      pic: '/static/images/items3/xiaomi_gaming_laptop.jpg',
+      imgs: '/static/images/items3/xiaomi_gaming_laptop.jpg',
+      brief: '电竞级体验，精准操控',
+      content: '<p>专为极客与游戏玩家打造，提供极速响应和精准定位。人体工学设计，长时间使用不疲劳。炫酷外观与强悍性能，点燃您的数字激情。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 3150,
+      positiveRating: 89,
+      skuList: [
+        { skuId: '217001', skuName: 'i7 16G 512G RTX4060', price: 7499.0, stocks: 147, properties: '规格:i7 16G 512G RTX4060' }
+      ]
+    },
+    {
+      prodId: '218',
+      prodName: '游戏鼠标垫',
+      name_en: 'Gaming Mouse Pad',
+      price: 9.9,
+      pic: '/static/images/items3/gaming_mouse_pad.jpg',
+      imgs: '/static/images/items3/gaming_mouse_pad.jpg',
+      brief: '电竞级体验，精准操控',
+      content: '<p>专为极客与游戏玩家打造，提供极速响应和精准定位。人体工学设计，长时间使用不疲劳。炫酷外观与强悍性能，点燃您的数字激情。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 2451,
+      positiveRating: 98,
+      skuList: [
+        { skuId: '218001', skuName: '黑色锁边款 30x80cm', price: 9.9, stocks: 585, properties: '规格:黑色锁边款 30x80cm' }
+      ]
+    },
+    {
+      prodId: '219',
+      prodName: '罗技鼠标垫',
+      name_en: 'Logitech Mouse Pad',
+      price: 39.0,
+      pic: '/static/images/items3/logitech_mouse_pad.jpg',
+      imgs: '/static/images/items3/logitech_mouse_pad.jpg',
+      brief: '电竞级体验，精准操控',
+      content: '<p>专为极客与游戏玩家打造，提供极速响应和精准定位。人体工学设计，长时间使用不疲劳。炫酷外观与强悍性能，点燃您的数字激情。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 3012,
+      positiveRating: 97,
+      skuList: [
+        { skuId: '219001', skuName: 'G240 布面鼠标垫', price: 39.0, stocks: 653, properties: '规格:G240 布面鼠标垫' }
+      ]
+    },
+    {
+      prodId: '220',
+      prodName: '罗技G102游戏鼠标',
+      name_en: 'Logitech G102 Gaming Mouse',
+      price: 89.0,
+      pic: '/static/images/items3/logitech_g102_gaming_mouse.jpg',
+      imgs: '/static/images/items3/logitech_g102_gaming_mouse.jpg',
+      brief: '电竞级体验，精准操控',
+      content: '<p>专为极客与游戏玩家打造，提供极速响应和精准定位。人体工学设计，长时间使用不疲劳。炫酷外观与强悍性能，点燃您的数字激情。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 619,
+      positiveRating: 88,
+      skuList: [
+        { skuId: '220001', skuName: '黑色 8000DPI', price: 89.0, stocks: 216, properties: '规格:黑色 8000DPI' }
+      ]
+    },
+    {
+      prodId: '221',
+      prodName: '连帽衫',
+      name_en: 'Hooded Sweatshirt / Hoodie',
+      price: 99.0,
+      pic: '/static/images/items3/hooded_sweatshirt_hoodie.jpg',
+      imgs: '/static/images/items3/hooded_sweatshirt_hoodie.jpg',
+      brief: '潮流设计，舒适保暖',
+      content: '<p>采用优质面料，亲肤柔软且透气，穿着体验极佳。时尚版型设计，剪裁合体，做工精细，轻松为您打造街头潮流造型。</p>',
+      categoryId: 101,
+      shopId: 1,
+      praiseNumber: 703,
+      positiveRating: 91,
+      skuList: [
+        { skuId: '221001', skuName: '黑色 M码', price: 99.0, stocks: 697, properties: '规格:黑色 M码' },
+        { skuId: '221002', skuName: '灰色 L码', price: 99.0, stocks: 253, properties: '规格:灰色 L码' },
+        { skuId: '221003', skuName: '白色 XL码', price: 99.0, stocks: 316, properties: '规格:白色 XL码' }
+      ]
+    },
+    {
+      prodId: '222',
+      prodName: '罗技C920s摄像头',
+      name_en: 'Logitech C920s HD Pro Webcam',
+      price: 329.0,
+      pic: '/static/images/items3/logitech_c920s_hd_pro_webcam.jpg',
+      imgs: '/static/images/items3/logitech_c920s_hd_pro_webcam.jpg',
+      brief: '电竞级体验，精准操控',
+      content: '<p>专为极客与游戏玩家打造，提供极速响应和精准定位。人体工学设计，长时间使用不疲劳。炫酷外观与强悍性能，点燃您的数字激情。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 3163,
+      positiveRating: 92,
+      skuList: [
+        { skuId: '222001', skuName: '高清1080P', price: 329.0, stocks: 123, properties: '规格:高清1080P' }
+      ]
+    },
+    {
+      prodId: '223',
+      prodName: '轻薄春季外套',
+      name_en: 'Lightweight Spring Jacket',
+      price: 95.0,
+      pic: '/static/images/items3/lightweight_spring_jacket.jpg',
+      imgs: '/static/images/items3/lightweight_spring_jacket.jpg',
+      brief: '潮流设计，舒适保暖',
+      content: '<p>采用优质面料，亲肤柔软且透气，穿着体验极佳。时尚版型设计，剪裁合体，做工精细，轻松为您打造街头潮流造型。</p>',
+      categoryId: 101,
+      shopId: 1,
+      praiseNumber: 1382,
+      positiveRating: 93,
+      skuList: [
+        { skuId: '223001', skuName: '米色', price: 95.0, stocks: 484, properties: '规格:米色' },
+        { skuId: '223002', skuName: '浅灰', price: 108.0, stocks: 670, properties: '规格:浅灰' },
+        { skuId: '223003', skuName: '奶油色', price: 125.0, stocks: 393, properties: '规格:奶油色' }
+      ]
+    },
+    {
+      prodId: '224',
+      prodName: 'USB-C转换器',
+      name_en: 'USB-C Adapters',
+      price: 20.0,
+      pic: '/static/images/items3/usb_c_adapters.jpg',
+      imgs: '/static/images/items3/usb_c_adapters.jpg',
+      brief: '多口扩展，高效传输',
+      content: '<p>提供丰富的接口扩展，支持高速数据稳定传输和快速充电。采用铝合金外壳，散热性能好，小巧便携，满足您的多样化办公需求。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 2237,
+      positiveRating: 99,
+      skuList: [
+        { skuId: '224001', skuName: '1件装', price: 20.0, stocks: 383, properties: '规格:1件装' },
+        { skuId: '224002', skuName: '5件装', price: 89.0, stocks: 234, properties: '规格:5件装' }
+      ]
+    }
     ]
   ),
 

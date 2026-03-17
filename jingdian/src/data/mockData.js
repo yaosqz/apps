@@ -1846,7 +1846,111 @@ const mockData = {
           { skuId: '104001', skuName: '单罐', price: 3.00, stocks: 700, properties: '规格:单罐' },
           { skuId: '104002', skuName: '1整箱（24罐）', price: 68.00, stocks: 130, properties: '规格:1整箱' }
         ]
-      }
+      },
+      {
+      prodId: '225',
+      prodName: 'MacBook Pro',
+      name_en: 'MacBook Pro',
+      price: 12999.0,
+      pic: '/static/images/items3/macbook_pro.jpg',
+      imgs: '/static/images/items3/macbook_pro.jpg',
+      brief: '强劲芯片，专业首选',
+      content: '<p>搭载最新系列强劲芯片，为您提供卓越的性能体验。无论是视频剪辑、3D渲染还是日常办公，都能轻松应对。色彩更鲜艳，细节更丰富的视网膜显示屏让您的工作更加出色。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 2242,
+      positiveRating: 89,
+      skuList: [
+        { skuId: '225001', skuName: '14英寸 M3 8G 512G 深空灰', price: 12999.0, stocks: 73, properties: '规格:14英寸 M3 8G 512G 深空灰' }
+      ]
+    },
+    {
+      prodId: '226',
+      prodName: '罗技MX518复刻版有线鼠标',
+      name_en: 'Logitech MX518 Legendary Wired Mouse',
+      price: 179.0,
+      pic: '/static/images/items3/logitech_mx518_legendary_wired_mouse.jpg',
+      imgs: '/static/images/items3/logitech_mx518_legendary_wired_mouse.jpg',
+      brief: '经典复刻，精准定位',
+      content: '<p>经典造型设计，手感出色。搭载高精度传感器，无论是在激烈的游戏竞技中还是在精细的专业设计中，都能为您带来绝佳的操作体验。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 2233,
+      positiveRating: 89,
+      skuList: [
+        { skuId: '226001', skuName: 'MX518 复刻版 黑色', price: 179.0, stocks: 437, properties: '规格:MX518 复刻版 黑色' }
+      ]
+    },
+    {
+      prodId: '227',
+      prodName: 'ThinkPad T14s',
+      name_en: 'ThinkPad T14s',
+      price: 8999.0,
+      pic: '/static/images/items3/thinkpad_t14s.jpg',
+      imgs: '/static/images/items3/thinkpad_t14s.jpg',
+      brief: '商务旗舰，坚固耐用',
+      content: '<p>传承经典设计，航空级碳纤维材质机身。出色的键盘手感和极高的稳定性，满足专业商务人士对移动办公的所有严苛需求。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 4442,
+      positiveRating: 96,
+      skuList: [
+        { skuId: '227001', skuName: 'i7-1355U 16G 512G 黑', price: 8999.0, stocks: 59, properties: '规格:i7-1355U 16G 512G 黑' },
+        { skuId: '227002', skuName: 'i7-1355U 32G 1TB 黑', price: 9999.0, stocks: 408, properties: '规格:i7-1355U 32G 1TB 黑' }
+      ]
+    },
+    {
+      prodId: '228',
+      prodName: 'ThinkPad X1 Carbon Gen 12',
+      name_en: 'ThinkPad X1 Carbon Gen 12',
+      price: 13999.0,
+      pic: '/static/images/items3/thinkpad_x1_carbon_gen_12.jpg',
+      imgs: '/static/images/items3/thinkpad_x1_carbon_gen_12.jpg',
+      brief: '商务旗舰，坚固耐用',
+      content: '<p>传承经典设计，航空级碳纤维材质机身。出色的键盘手感和极高的稳定性，满足专业商务人士对移动办公的所有严苛需求。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 475,
+      positiveRating: 90,
+      skuList: [
+        { skuId: '228001', skuName: 'Ultra 7 32GB内存 1TB固态', price: 13999.0, stocks: 360, properties: '规格:Ultra 7 32GB内存 1TB固态' },
+        { skuId: '228002', skuName: 'Ultra 7 64GB内存 2TB固态', price: 15999.0, stocks: 368, properties: '规格:Ultra 7 64GB内存 2TB固态' }
+      ]
+    },
+    {
+      prodId: '229',
+      prodName: '罗技G413 SE有线机械键盘',
+      name_en: 'Logitech G413 SE Wired Mechanical Keyboard',
+      price: 349.0,
+      pic: '/static/images/items3/logitech_g413_se_wired_mechanical_keyboard.jpg',
+      imgs: '/static/images/items3/logitech_g413_se_wired_mechanical_keyboard.jpg',
+      brief: '机械触感，极速响应',
+      content: '<p>采用高品质机械轴体，敲击回馈清脆，经久耐用。支持多键无冲与自定义背光，助您在工作和游戏中火力全开。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 2812,
+      positiveRating: 96,
+      skuList: [
+        { skuId: '229001', skuName: '黑色 104键 类茶轴', price: 349.0, stocks: 158, properties: '规格:黑色 104键 类茶轴' }
+      ]
+    },
+    {
+      prodId: '230',
+      prodName: 'Apple MagSafe充电器',
+      name_en: 'Apple MagSafe Charger',
+      price: 299.0,
+      pic: '/static/images/items3/apple_magsafe_charger.jpg',
+      imgs: '/static/images/items3/apple_magsafe_charger.jpg',
+      brief: '磁吸充电，快充体验',
+      content: '<p>官方原装品质，精准磁吸对位，一贴即充。支持高效快速充电，体积小巧便携，让您的设备时刻保持充足电量。</p>',
+      categoryId: 202,
+      shopId: 1,
+      praiseNumber: 2058,
+      positiveRating: 90,
+      skuList: [
+        { skuId: '230001', skuName: '官方原装 15W 磁吸充电器', price: 299.0, stocks: 361, properties: '规格:官方原装 15W 磁吸充电器' }
+      ]
+    }
     ]
   ),
 

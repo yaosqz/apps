@@ -9089,5 +9089,75 @@ const menus = {
       ]
     },
   ],
+  // 38: 早安粥铺（晨光店）
+  38: [
+    {
+      id: 3800,
+      name: '营养早餐',
+      type: 1,
+      icon_url: '',
+      foods: [
+        {
+          item_id: 380000, category_id: 3800, food_id: 3800000,
+          name: '粥包套餐', name_en: 'Congee and Steamed Bun Set', price: 18, description: '皮蛋瘦肉粥 + 鲜肉包x2',
+          rating: 4.8, month_sales: 620, tips: '18起',
+          image_path: foodImage('套餐', '#f39c12'),
+          specs: [], packing_fee: 1, stock: 100, sku_id: 3800000,
+        },
+      ]
+    }
+  ],
+
+  // 39: 寻味家常菜
+  39: [
+    {
+      id: 3900,
+      name: '招牌硬菜',
+      type: 1,
+      icon_url: '',
+      foods: [
+        {
+          item_id: 390000, category_id: 3900, food_id: 3900000,
+          name: '蒸鱼', name_en: 'Steamed Fish', price: 45, description: '清蒸鲈鱼，约500g',
+          rating: 4.9, month_sales: 158, tips: '45起',
+          image_path: foodImage('蒸鱼', '#d35400'),
+          specs: [], packing_fee: 2, stock: 50, sku_id: 3900000,
+        },
+      ]
+    }
+  ],
+
+  // 40: 亚洲食坊·便当拉面
+  40: [
+    {
+      id: 4000,
+      name: '人气主食',
+      type: 1,
+      icon_url: '',
+      foods: [
+        {
+          item_id: 400000, category_id: 4000, food_id: 4000000,
+          name: '鸡排饭', name_en: 'Chicken Cutlet Rice Bowl', price: 22, description: '脆皮鸡排+卤蛋+时蔬',
+          rating: 4.7, month_sales: 412, tips: '22起',
+          image_path: foodImage('鸡排', '#e67e22'),
+          specs: [], packing_fee: 1, stock: 150, sku_id: 4000000,
+        },
+        {
+          item_id: 400001, category_id: 4000, food_id: 4000001,
+          name: '烤肉拌饭', name_en: 'BBQ Meat Rice Bowl', price: 24, description: '韩式肥牛拌饭',
+          rating: 4.8, month_sales: 389, tips: '24起',
+          image_path: foodImage('烤肉', '#c0392b'),
+          specs: [], packing_fee: 1, stock: 120, sku_id: 4000001,
+        },
+        {
+          item_id: 400002, category_id: 4000, food_id: 4000002,
+          name: '日式速食拉面', name_en: 'Japanese Instant Ramen Bowl', price: 25, description: '豚骨叉烧拉面',
+          rating: 4.5, month_sales: 210, tips: '25起',
+          image_path: foodImage('拉面', '#d35400'),
+          specs: [], packing_fee: 2, stock: 80, sku_id: 4000002,
+        },
+      ]
+    }
+  ],
 }
 export default menus
