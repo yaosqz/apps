@@ -5,6 +5,36 @@
 import { mockShops, mockMenus, mockCategories, mockRatings, mockAddresses, mockUser } from '../mock-data'
 import { getStore, setStore } from '../config/mUtils'
 
+// ============ 模糊匹配 ============
+
+/**
+ * 判断 a 的每个非空格字符是否按顺序出现在 b 中
+ */
+function isSubsequence(a, b) {
+  let bi = 0
+  for (let ai = 0; ai < a.length; ai++) {
+    if (a[ai] === ' ') continue
+    const found = b.indexOf(a[ai], bi)
+    if (found < 0) return false
+    bi = found + 1
+  }
+  return true
+}
+
+/**
+ * 模糊匹配（双向）：
+ * - 包含匹配：text.includes(keyword) 或 keyword.includes(text)
+ * - 子序列匹配：keyword 是 text 的子序列，或 text 是 keyword 的子序列
+ * 例如 "宫鸡丁" 匹配 "宫保鸡丁"，"宫保鸡丁套餐" 也匹配 "宫保鸡丁"
+ */
+function fuzzyMatch(text, keyword) {
+  if (!text || !keyword) return false
+  const t = text.toLowerCase()
+  const k = keyword.toLowerCase()
+  if (t.includes(k) || k.includes(t)) return true
+  return isSubsequence(k, t) || isSubsequence(t, k)
+}
+
 // ============ 首页相关 ============
 
 export const cityGuess = () => Promise.resolve({
@@ -33,8 +63,9 @@ export const shopList = (latitude, longitude, offset = 0, restaurant_category_id
 
 export const searchRestaurant = (keyword) => {
   const results = mockShops.filter(shop =>
-    shop.name.toLowerCase().includes(keyword.toLowerCase()) ||
-    (shop.category && shop.category.toLowerCase().includes(keyword.toLowerCase()))
+    fuzzyMatch(shop.name, keyword) ||
+    fuzzyMatch(shop.category, keyword) ||
+    fuzzyMatch(shop.name_en, keyword)
   )
   return Promise.resolve(results)
 }
@@ -51,8 +82,9 @@ export const searchGoods = (keyword) => {
       if (!Array.isArray(cat.foods)) return
       cat.foods.forEach(food => {
         if (
-          food.name.toLowerCase().includes(kw) ||
-          (food.description && food.description.toLowerCase().includes(kw))
+          fuzzyMatch(food.name, kw) ||
+          fuzzyMatch(food.description, kw) ||
+          fuzzyMatch(food.name_en, kw)
         ) {
           const shop = shopMap[shopId]
           results.push({

@@ -141,10 +141,7 @@ export default {
       uni.navigateTo({ url: `/pages/shop/shop?id=${id}` })
     },
     goFood(food) {
-      const foodData = encodeURIComponent(JSON.stringify(food))
-      uni.navigateTo({
-        url: `/pages/foodDetail/foodDetail?shopId=${food.shop_id}&categoryId=${food.category_id}&foodData=${foodData}`
-      })
+      uni.navigateTo({ url: `/pages/shop/shop?id=${food.shop_id}` })
     }
   }
 }
