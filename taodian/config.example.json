@@ -1,0 +1,44 @@
+{
+  "showSplashAd": false,
+  "requireLogin": true,
+  "defaultUserId": "mashu001",
+  "mockOrders": [
+    {
+      "orderNumber": "639281475036294",
+      "userId": "mashu001",
+      "status": 3,
+      "totalMoney": 1999.00,
+      "actualTotal": 1999.00,
+      "createTime": "2025-9-05 09:30:00",
+      "orderItemDtos": [
+        {
+          "prodId": "11",
+          "prodName": "iPhone 15 Pro",
+          "pic": "/static/images/items2/unsplash-1695048133142-1a20484d2569.jpg",
+          "skuName": "256GB 原色钛金属",
+          "price": 1999.00,
+          "prodCount": 1
+        }
+      ]
+    },
+    {
+      "orderNumber": "274958163074928",
+      "userId": "mashu001",
+      "status": 5,
+      "totalMoney": 299.00,
+      "actualTotal": 299.00,
+      "createTime": "2025-09-27 15:20:00",
+      "orderItemDtos": [
+        {
+          "prodId": "14",
+          "prodName": "运动休闲鞋",
+          "pic": "/static/images/items2/unsplash-1549298916-b41d501d3772.jpg",
+          "skuName": "42码 棕色",
+          "price": 299.00,
+          "prodCount": 1
+        }
+      ]
+    }
+  ]
+}
+
