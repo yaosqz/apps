@@ -17,6 +17,7 @@ export default [
   {
     id: 1,
     name: '好味道中餐馆（建国路店）',
+    name_en: 'Good Taste Chinese Restaurant',
     image_path: shopImage('中餐', '#e74c3c'),
     rating: 4.7,
     recent_order_num: 682,
@@ -43,6 +44,7 @@ export default [
   {
     id: 2,
     name: '鲜の寿司（中关村店）',
+    name_en: 'Fresh Sushi',
     image_path: shopImage('寿司', '#3498db'),
     rating: 4.9,
     recent_order_num: 423,
@@ -68,6 +70,7 @@ export default [
   {
     id: 3,
     name: '意式手工面坊',
+    name_en: 'Italian Handmade Pasta',
     image_path: shopImage('意面', '#27ae60'),
     rating: 4.5,
     recent_order_num: 318,
@@ -93,6 +96,7 @@ export default [
   {
     id: 4,
     name: '美味汉堡王（望京店）',
+    name_en: 'Delicious Burger King',
     image_path: shopImage('汉堡', '#f39c12'),
     rating: 4.6,
     recent_order_num: 1205,
@@ -118,6 +122,7 @@ export default [
   {
     id: 5,
     name: '绿色水果店',
+    name_en: 'Green Fruit Shop',
     image_path: shopImage('水果', '#2ecc71'),
     rating: 4.8,
     recent_order_num: 801,
@@ -138,6 +143,7 @@ export default [
   {
     id: 6,
     name: '肯快餐店',
+    name_en: 'Ken Fried Chicken Fast Food',
     image_path: shopImage('炸鸡', '#e67e22'),
     rating: 4.5,
     recent_order_num: 622,
@@ -158,6 +164,7 @@ export default [
   {
     id: 7,
     name: '功夫粉店',
+    name_en: 'Kung Fu Noodle Shop',
     image_path: shopImage('面食', '#34495e'),
     rating: 4.4,
     recent_order_num: 1280,
@@ -178,6 +185,7 @@ export default [
   {
     id: 8,
     name: '美味快餐',
+    name_en: 'Delicious Fast Food',
     image_path: shopImage('快餐', '#f39c12'),
     rating: 4.6,
     recent_order_num: 1491,
@@ -198,6 +206,7 @@ export default [
   {
     id: 9,
     name: '肯汉堡',
+    name_en: 'Ken Burger Fried Chicken',
     image_path: shopImage('炸鸡', '#e67e22'),
     rating: 4.7,
     recent_order_num: 1710,
@@ -218,6 +227,7 @@ export default [
   {
     id: 10,
     name: '田园水果店',
+    name_en: 'Pastoral Fruit Shop',
     image_path: shopImage('水果', '#2ecc71'),
     rating: 4.8,
     recent_order_num: 339,
@@ -238,6 +248,7 @@ export default [
   {
     id: 11,
     name: '滋滋烧烤',
+    name_en: 'Sizzle BBQ',
     image_path: shopImage('烧烤', '#c0392b'),
     rating: 4.5,
     recent_order_num: 1166,
@@ -258,6 +269,7 @@ export default [
   {
     id: 12,
     name: '绿色优选',
+    name_en: 'Green Premium Fruit',
     image_path: shopImage('水果', '#2ecc71'),
     rating: 4.6,
     recent_order_num: 1135,
@@ -278,6 +290,7 @@ export default [
   {
     id: 13,
     name: '一面拉面',
+    name_en: 'Yi Mian Ramen Noodle',
     image_path: shopImage('面食', '#34495e'),
     rating: 4.5,
     recent_order_num: 491,
@@ -298,6 +311,7 @@ export default [
   {
     id: 14,
     name: '暖心快餐',
+    name_en: 'Warm Heart Fast Food',
     image_path: shopImage('快餐', '#f39c12'),
     rating: 4.8,
     recent_order_num: 1425,
@@ -318,6 +332,7 @@ export default [
   {
     id: 15,
     name: '东北餐馆',
+    name_en: 'Northeast Chinese Restaurant',
     image_path: shopImage('中餐', '#e74c3c'),
     rating: 4.8,
     recent_order_num: 207,
@@ -338,6 +353,7 @@ export default [
   {
     id: 16,
     name: '农家果园',
+    name_en: 'Farmhouse Orchard Fruit',
     image_path: shopImage('水果', '#2ecc71'),
     rating: 4.1,
     recent_order_num: 1817,
@@ -358,6 +374,7 @@ export default [
   {
     id: 17,
     name: '大大炸鸡',
+    name_en: 'Big Big Fried Chicken',
     image_path: shopImage('炸鸡', '#e67e22'),
     rating: 4.1,
     recent_order_num: 325,
@@ -378,6 +395,7 @@ export default [
   {
     id: 18,
     name: '张氏餐馆',
+    name_en: "Zhang's Chinese Restaurant",
     image_path: shopImage('中餐', '#e74c3c'),
     rating: 4.3,
     recent_order_num: 681,
@@ -398,8 +416,7 @@ export default [
   {
     id: 19,
     name: '快乐盒饭',
-    image_path: shopImage('快餐', '#f39c12'),
-    rating: 4.7,
+    name_en: 'Happy Bento Box',
     recent_order_num: 136,
     float_minimum_order_amount: 15,
     piecewise_agent_fee: {"tips": "配送费¥0"},
@@ -418,6 +435,7 @@ export default [
   {
     id: 20,
     name: '美味简餐',
+    name_en: 'Delicious Simple Meals',
     image_path: shopImage('快餐', '#f39c12'),
     rating: 4.3,
     recent_order_num: 1872,
@@ -438,6 +456,7 @@ export default [
   {
     id: 21,
     name: '绿色农场',
+    name_en: 'Green Farm Fruit',
     image_path: shopImage('水果', '#2ecc71'),
     rating: 4.1,
     recent_order_num: 990,
@@ -458,6 +477,7 @@ export default [
   {
     id: 22,
     name: '幸福面包房',
+    name_en: 'Happiness Bakery Cake',
     image_path: shopImage('蛋糕', '#ff9ff3'),
     rating: 4.7,
     recent_order_num: 1804,
@@ -478,6 +498,7 @@ export default [
   {
     id: 23,
     name: '甜茶饮',
+    name_en: 'Sweet Milk Tea Drinks',
     image_path: shopImage('奶茶', '#9b59b6'),
     rating: 4.7,
     recent_order_num: 475,
@@ -498,6 +519,7 @@ export default [
   {
     id: 24,
     name: '重庆拉面',
+    name_en: 'Chongqing Ramen Noodle',
     image_path: shopImage('面食', '#34495e'),
     rating: 4.1,
     recent_order_num: 291,
@@ -518,8 +540,7 @@ export default [
   {
     id: 25,
     name: '快捷便当',
-    image_path: shopImage('快餐', '#f39c12'),
-    rating: 4.9,
+    name_en: 'Quick Bento Box',
     recent_order_num: 519,
     float_minimum_order_amount: 20,
     piecewise_agent_fee: {"tips": "配送费¥1"},
@@ -538,6 +559,7 @@ export default [
   {
     id: 26,
     name: '速食便当',
+    name_en: 'Express Bento Fast Food',
     image_path: shopImage('快餐', '#f39c12'),
     rating: 4.1,
     recent_order_num: 1326,
@@ -558,6 +580,7 @@ export default [
   {
     id: 27,
     name: '山西小面',
+    name_en: 'Shanxi Noodles',
     image_path: shopImage('面食', '#34495e'),
     rating: 4.1,
     recent_order_num: 223,
@@ -578,6 +601,7 @@ export default [
   {
     id: 28,
     name: '法式蛋糕',
+    name_en: 'French Cake Bakery',
     image_path: shopImage('蛋糕', '#ff9ff3'),
     rating: 4.2,
     recent_order_num: 1329,
@@ -598,6 +622,7 @@ export default [
   {
     id: 29,
     name: '快乐盒饭64号店',
+    name_en: 'Happy Bento Store No.64',
     image_path: shopImage('快餐', '#f39c12'),
     rating: 4.1,
     recent_order_num: 755,
@@ -618,6 +643,7 @@ export default [
   {
     id: 30,
     name: '大大炸鸡88号店',
+    name_en: 'Big Big Fried Chicken Store No.88',
     image_path: shopImage('炸鸡', '#e67e22'),
     rating: 4.8,
     recent_order_num: 242,
@@ -638,6 +664,7 @@ export default [
   {
     id: 31,
     name: '快捷盒饭',
+    name_en: 'Quick Bento Fast Food',
     image_path: shopImage('快餐', '#f39c12'),
     rating: 4.8,
     recent_order_num: 890,
@@ -658,6 +685,7 @@ export default [
   {
     id: 32,
     name: '星空面包房',
+    name_en: 'Starry Sky Bakery Cake',
     image_path: shopImage('蛋糕', '#ff9ff3'),
     rating: 4.1,
     recent_order_num: 335,
@@ -678,6 +706,7 @@ export default [
   {
     id: 33,
     name: '冰时光',
+    name_en: 'Ice Time Milk Tea Drinks',
     image_path: shopImage('奶茶', '#9b59b6'),
     rating: 4.1,
     recent_order_num: 1936,
@@ -698,6 +727,7 @@ export default [
   {
     id: 34,
     name: '馋嘴炸鸡店',
+    name_en: 'Greedy Fried Chicken Shop',
     image_path: shopImage('炸鸡', '#e67e22'),
     rating: 4.2,
     recent_order_num: 1009,
