@@ -12,7 +12,7 @@
 .fixed-box {
   position: fixed;
   width: 100%;
-  top: 0;
+  top: var(--window-top, 0px);
   z-index: 999;
   background: #fff;
   .tabs {
@@ -118,7 +118,7 @@
   justify-content: space-between;
 }
 .prod-list {
-  padding-top: 250rpx;
+  padding-top: calc(250rpx + var(--window-top, 0px));
   min-height: calc(100vh - 150rpx);
   .cont-item {
     padding: 0 20rpx 20rpx 20rpx;

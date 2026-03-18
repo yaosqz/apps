@@ -15,7 +15,7 @@ page {
 }
 .navWrap {
   position: fixed;
-  top: 0;
+  top: var(--window-top, 0px);
   left: 0;
   z-index: 1;
   overflow: hidden;

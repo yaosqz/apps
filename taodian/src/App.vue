@@ -7,6 +7,8 @@ export default {
   onLaunch() {
     // 加载并保存配置到全局存储
     this.loadConfig()
+    // 初始化 Capacitor 返回键支持
+    this.initCapacitorBackButton()
   },
   methods: {
     async loadConfig() {
@@ -41,6 +43,52 @@ export default {
         uni.setStorageSync('autoLoginProcessed', true)
         // 初始化购物车数量
         http.getCartCount()
+      }
+    },
+    
+    initCapacitorBackButton() {
+      // 只在 Capacitor 原生环境中执行
+      if (typeof window === 'undefined' || !window.Capacitor) {
+        return
+      }
+      
+      try {
+        const { App: CapApp } = window.Capacitor.Plugins
+        if (!CapApp) {
+          console.warn('Capacitor App plugin not available')
+          return
+        }
+        
+        let lastBackPress = 0
+        
+        // 监听物理返回键
+        CapApp.addListener('backButton', () => {
+          // 获取当前页面栈
+          const pages = getCurrentPages()
+          const currentPage = pages[pages.length - 1]
+          
+          if (pages.length === 1) {
+            // 在首页，实现双击退出应用
+            const currentTime = Date.now()
+            if (currentTime - lastBackPress < 2000) {
+              // 2秒内第二次按下，退出应用
+              CapApp.exitApp()
+            } else {
+              // 首次按下
+              lastBackPress = currentTime
+              uni.showToast({
+                title: '再按一次退出应用',
+                icon: 'none',
+                duration: 2000
+              })
+            }
+          } else {
+            // 非首页，返回上一页
+            uni.navigateBack({ delta: 1 })
+          }
+        })
+      } catch (error) {
+        console.error('Failed to initialize Capacitor back button:', error)
       }
     },
     
@@ -115,9 +163,8 @@ export default {
 
 <style lang="scss" scoped>
 @import "./app.css";
-/* 隐藏头部 */
 uni-page-head {
-  display: none;
+  z-index: 1002 !important;
 }
 /* 轮播图指示点 */
 uni-swiper .uni-swiper-dots-horizontal {

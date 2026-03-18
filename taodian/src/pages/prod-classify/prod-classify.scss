@@ -8,7 +8,7 @@
   height: 2rpx;
   background: #e1e1e1;
   position: fixed;
-  top: 0;
+  top: var(--window-top, 0px);
 }
 .tit-background {
   width: 100%;

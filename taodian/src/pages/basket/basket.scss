@@ -13,7 +13,7 @@
   padding: 24rpx 32rpx;
   border-bottom: 1rpx solid #f0f0f0;
   position: sticky;
-  top: 0;
+  top: var(--window-top, 0px);
   z-index: 100;
   
   .header-left {

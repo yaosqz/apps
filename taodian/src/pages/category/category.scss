@@ -4,7 +4,7 @@
   height: 100%;
 }
 .main {
-  padding-top: 100rpx;
+  padding-top: calc(100rpx + var(--window-top, 0px));
   position: fixed;
   display: flex;
   overflow: hidden;
@@ -13,7 +13,7 @@
 .search-bar {
   width: 100%;
   position: fixed;
-  top: 0;
+  top: var(--window-top, 0px);
   left: 0;
   color: #777;
   background: #fff;

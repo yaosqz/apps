@@ -3,6 +3,11 @@ body, page {
   background-color: #ffffff;
 }
 
+/* Keep native navigation visible above page-level fixed bars on H5. */
+uni-page-head {
+  z-index: 1002 !important;
+}
+
 .container {
   height: 100%;
   box-sizing: border-box;

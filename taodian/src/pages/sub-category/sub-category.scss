@@ -5,7 +5,7 @@
   width: 100%;
   white-space: nowrap;
   position: fixed;
-  top: 0px;
+  top: var(--window-top, 0px);
   z-index: 999;
   background-color: #fff;
   border-bottom: 2rpx solid #f4f4f4;
@@ -20,6 +20,8 @@
 }
 .prod-item {
   height: calc(100vh - 100rpx);
+  padding-top: 100rpx;
+  box-sizing: border-box;
 }
 .on {
   border-bottom: 4rpx solid #e43130;

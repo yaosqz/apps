@@ -7,7 +7,7 @@
 }
 .order-tit {
   position: fixed;
-  top: 0;
+  top: var(--window-top, 0px);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -50,7 +50,7 @@
   }
 }
 .main {
-  padding-top: 15rpx;
+  padding-top: calc(115rpx + var(--window-top, 0px));
 }
 .prod-item {
   background-color: #fff;
