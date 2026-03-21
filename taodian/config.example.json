@@ -1,6 +1,6 @@
 {
   "showSplashAd": false,
-  "requireLogin": true,
+  "requireLogin": false,
   "defaultUserId": "mashu001",
   "mockOrders": [
     {

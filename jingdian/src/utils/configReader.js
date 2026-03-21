@@ -127,16 +127,16 @@ export const getSplashAdConfig = async () => {
 
 /**
  * Check if login is required
- * @returns {Promise<boolean>} True if login is required (default: true)
+ * @returns {Promise<boolean>} True if login is required (default: false)
  */
 export const isLoginRequired = async () => {
   const config = await readConfig()
   
   if (!config) {
-    return true // Default to requiring login
+    return false // Default to auto-login
   }
   
-  return config.requireLogin !== false // Default to true if not specified
+  return config.requireLogin === true // Only explicit true requires login
 }
 
 /**
@@ -161,7 +161,7 @@ export const getLoginConfig = async () => {
   const config = await readConfig()
   
   return {
-    requireLogin: config?.requireLogin !== false, // Default to true
+    requireLogin: config?.requireLogin === true, // Default to false
     defaultUserId: config?.defaultUserId || 'mashu001'
   }
 }

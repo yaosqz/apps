@@ -73,16 +73,29 @@ export default {
           // 处理自动登录逻辑
           await this.handleAutoLogin(config)
         } else {
-          // 如果没有配置，默认需要登录
-          console.log('No config loaded, login required by default')
-          uni.setStorageSync('autoLoginProcessed', true)
+          // 如果没有配置，默认自动登录
+          const defaultConfig = {
+            requireLogin: false,
+            defaultUserId: 'mashu001'
+          }
+          console.log('No config loaded, using default auto-login config:', defaultConfig)
+          uni.setStorageSync('app_config', JSON.stringify(defaultConfig))
+          uni.$emit('configUpdated', defaultConfig)
+          await this.handleAutoLogin(defaultConfig)
         }
         
         // 初始化购物车数量（登录后）
         http.getCartCount()
       } catch (error) {
         console.error('Failed to load config:', error)
-        uni.setStorageSync('autoLoginProcessed', true)
+        const fallbackConfig = {
+          requireLogin: false,
+          defaultUserId: 'mashu001'
+        }
+        console.log('Using fallback auto-login config after load failure:', fallbackConfig)
+        uni.setStorageSync('app_config', JSON.stringify(fallbackConfig))
+        uni.$emit('configUpdated', fallbackConfig)
+        await this.handleAutoLogin(fallbackConfig)
         // 初始化购物车数量
         http.getCartCount()
       }
