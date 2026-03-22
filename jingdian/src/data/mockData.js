@@ -2147,51 +2147,51 @@ const mockData = {
 
   // User addresses
   addresses: [
-    // {
-    //   addrId: 1,
-    //   userId: 'demo001',
-    //   receiver: '张三',
-    //   mobile: '13800138000',
-    //   province: '广东省',
-    //   city: '深圳市',
-    //   area: '南山区',
-    //   provinceId: 440000,
-    //   cityId: 440300,
-    //   areaId: 440305,
-    //   addr: '科技园南区某某大厦A座1001室',
-    //   isDefault: 1,
-    //   createTime: '2024-08-30 10:00:00'
-    // },
-    // {
-    //   addrId: 2,
-    //   userId: 'test001',
-    //   receiver: '李四',
-    //   mobile: '13900139000',
-    //   province: '北京市',
-    //   city: '北京市',
-    //   area: '朝阳区',
-    //   provinceId: 110000,
-    //   cityId: 110100,
-    //   areaId: 110105,
-    //   addr: '望京SOHO T3 B座1888室',
-    //   isDefault: 1,
-    //   createTime: '2024-08-30 10:00:00'
-    // },
-    // {
-    //   addrId: 3,
-    //   userId: 'mashu001',
-    //   receiver: 'Mashu',
-    //   mobile: '13800138888',
-    //   province: '浙江省',
-    //   city: '杭州市',
-    //   area: '西湖区',
-    //   provinceId: 330000,
-    //   cityId: 330100,
-    //   areaId: 330106,
-    //   addr: '文三路555号西溪国际商务中心2号楼8楼',
-    //   isDefault: 1,
-    //   createTime: '2024-08-30 10:00:00'
-    // }
+    {
+      addrId: 1,
+      userId: 'demo001',
+      receiver: '张三',
+      mobile: '13800138000',
+      province: '广东省',
+      city: '深圳市',
+      area: '南山区',
+      provinceId: 440000,
+      cityId: 440300,
+      areaId: 440305,
+      addr: '科技园南区某某大厦A座1001室',
+      isDefault: 1,
+      createTime: '2024-08-30 10:00:00'
+    },
+    {
+      addrId: 2,
+      userId: 'test001',
+      receiver: '李四',
+      mobile: '13900139000',
+      province: '北京市',
+      city: '北京市',
+      area: '朝阳区',
+      provinceId: 110000,
+      cityId: 110100,
+      areaId: 110105,
+      addr: '望京SOHO T3 B座1888室',
+      isDefault: 1,
+      createTime: '2024-08-30 10:00:00'
+    },
+    {
+      addrId: 3,
+      userId: 'mashu001',
+      receiver: 'Mashu',
+      mobile: '13800138888',
+      province: '浙江省',
+      city: '杭州市',
+      area: '西湖区',
+      provinceId: 330000,
+      cityId: 330100,
+      areaId: 330106,
+      addr: '文三路555号西溪国际商务中心2号楼8楼',
+      isDefault: 1,
+      createTime: '2024-08-30 10:00:00'
+    }
   ],
 
   // Area data (省市区)
