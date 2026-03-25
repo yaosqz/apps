@@ -1,4 +1,6 @@
 <script>
+import { App } from '@capacitor/app'
+
 export default {
   onLaunch() {
     console.log('App Launch')
@@ -27,29 +29,38 @@ export default {
 
       let lastBackTime = 0
 
-      import('@capacitor/app')
-        .then(({ App }) => {
-          App.addListener('backButton', () => {
-            const pages = getCurrentPages()
+      try {
+        App.addListener('backButton', () => {
+          const pages = getCurrentPages()
+          const currentPage = pages[pages.length - 1]
 
-            if (pages.length > 1) {
-              // 非首页，正常回退
-              uni.navigateBack()
+          // 检查是否是 tabbar 页面或通过 pages.length 判断
+          const tabPages = [
+            'pages/msite/msite',
+            'pages/search/search',
+            'pages/order/order',
+            'pages/profile/profile'
+          ]
+          
+          const isTabPage = currentPage && tabPages.includes(currentPage.route)
+
+          if (pages.length > 1 && !isTabPage) {
+            // 非首页，正常回退
+            uni.navigateBack()
+          } else {
+            // 首页，双击退出逻辑
+            const now = Date.now()
+            if (now - lastBackTime < 2000) {
+              App.exitApp()
             } else {
-              // 首页，双击退出逻辑
-              const now = Date.now()
-              if (now - lastBackTime < 2000) {
-                App.exitApp()
-              } else {
-                lastBackTime = now
-                uni.showToast({ title: '再按一次退出应用', icon: 'none' })
-              }
+              lastBackTime = now
+              uni.showToast({ title: '再按一次退出应用', icon: 'none' })
             }
-          })
+          }
         })
-        .catch((err) => {
-          console.warn('Capacitor App plugin not available:', err)
-        })
+      } catch (err) {
+        console.warn('Capacitor App plugin error:', err)
+      }
     }
   }
 }
