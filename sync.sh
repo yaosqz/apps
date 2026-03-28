@@ -3,12 +3,16 @@
 # 将指定项目的h5构建文件同步到 ../appbuild 目录下对应项目的 www 目录
 
 echo "Which project to sync?"
+echo "a) taodian"
 echo "c) chilemei"
 echo "j) jingdian"
 echo "t) tuantuan"
-read -p "Enter choice (c/j/t): " choice
+read -p "Enter choice (a/c/j/t): " choice
 
 case "$choice" in
+    a)
+        project="taodian"
+        ;;
     c)
         project="chilemei"
         ;;
@@ -25,7 +29,7 @@ case "$choice" in
 esac
 
 src="./${project}/dist/build/h5"
-dst="../appbuild/${project}/www"
+dst="../appnouni/${project}/www"
 
 if [ ! -d "$src" ]; then
     echo "Source directory not found: $src"
