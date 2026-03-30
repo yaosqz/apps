@@ -26,7 +26,7 @@ pnpm build:h5
 pnpm init
 
 # 安装 Capacitor 7 (适配 Node 16/18/20)
-pnpm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 @capacitor/app@7 @capacitor/geolocation@7
+pnpm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 @capacitor/app@7
 
 npx cap init # 此时输入初始化信息
 
@@ -79,6 +79,8 @@ npx cap sync
 ```
 
 ## 添加位置信息权限
+
+> 由于回退了定位功能，此项无需配置，亦无需`pnpm install @capacitor/geolocation@7`
 
 将chilemei和tuantuan的Android项目的`AndroidManifest.xml`文件的Permissions修改为以下内容：
 
