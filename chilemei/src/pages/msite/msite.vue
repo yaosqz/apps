@@ -56,7 +56,7 @@ export default {
     this[INIT_BUYCART]()
     const cityInfo = await cityGuess()
     this.msiteTitle = cityInfo.name
-    uni.setNavigationBarTitle({ title: cityInfo.name + ' - 外卖' })
+    uni.setNavigationBarTitle({ title: '外卖' })
     this.geohash = cityInfo.latitude + ',' + cityInfo.longitude
     this[RECORD_ADDRESS]({ latitude: cityInfo.latitude, longitude: cityInfo.longitude })
     this[SAVE_GEOHASH](this.geohash)

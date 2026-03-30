@@ -16,7 +16,7 @@ function shopImage(text, bgColor) {
 export default [
   {
     id: 1,
-    name: '好味道中餐馆（建国路店）',
+    name: '好味道中餐馆',
     name_en: 'Good Taste Chinese Restaurant',
     image_path: shopImage('中餐', '#e74c3c'),
     rating: 4.7,
@@ -43,7 +43,7 @@ export default [
   },
   {
     id: 2,
-    name: '鲜の寿司（中关村店）',
+    name: '鲜の寿司',
     name_en: 'Fresh Sushi',
     image_path: shopImage('寿司', '#3498db'),
     rating: 4.9,
@@ -95,7 +95,7 @@ export default [
   },
   {
     id: 4,
-    name: '美味汉堡王（望京店）',
+    name: '美味汉堡王',
     name_en: 'Delicious Burger King',
     image_path: shopImage('汉堡', '#f39c12'),
     rating: 4.6,
@@ -747,7 +747,7 @@ export default [
   },
   {
     id: 38,
-    name: '早安粥铺（晨光店）',
+    name: '早安粥铺',
     name_en: 'Good Morning Congee Shop',
     image_path: shopImage('粥点', '#f1c40f'),
     rating: 4.7,
