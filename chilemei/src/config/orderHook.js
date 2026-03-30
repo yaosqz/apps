@@ -21,13 +21,20 @@ export async function notifyOrderComplete(orderInfo) {
       order: {
         orderId: orderInfo.orderId,
         totalPrice: orderInfo.totalPrice,
+        deliveryFee: orderInfo.deliveryFee || 0,
+        packingFee: orderInfo.packingFee || 0,
         foods: orderInfo.foods,
+        receiver: orderInfo.contactName || '',
+        mobile: orderInfo.phone || '',
         address: orderInfo.address,
         shopName: orderInfo.shopName,
         shopId: orderInfo.shopId,
         remark: orderInfo.remark || '',
         paymentMethod: orderInfo.paymentMethod || '在线支付',
         orderTime: orderInfo.timestamp || Date.now(),
+        status: orderInfo.status || 'paid',
+        invoice: orderInfo.invoice || '',
+        addressId: orderInfo.addressId || '',
       }
     }
   }

@@ -88,8 +88,16 @@ export default {
               shopName: orderDetail.shop_name,
               shopId: orderDetail.shop_id,
               remark: orderDetail.remark,
+              contactName: orderDetail.contact_name,
+              phone: orderDetail.phone,
               paymentMethod: methodName,
               timestamp: orderDetail.timestamp,
+              createdAt: orderDetail.created_at,
+              status: orderDetail.status,
+              deliveryFee: orderDetail.delivery_fee,
+              packingFee: orderDetail.packing_fee,
+              invoice: orderDetail.invoice,
+              addressId: orderDetail.address_id,
             })
           }
         }
