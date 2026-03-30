@@ -30,8 +30,7 @@
 
 <script>
 import { mapState, mapMutations } from 'vuex'
-import { Geolocation } from '@capacitor/geolocation'
-import { msiteFoodTypes } from '@/service/getData'
+import { cityGuess, msiteFoodTypes } from '@/service/getData'
 import { RECORD_ADDRESS, SAVE_GEOHASH, INIT_BUYCART } from '@/store/mutation-types'
 
 export default {
@@ -55,61 +54,17 @@ export default {
   },
   async onLoad() {
     this[INIT_BUYCART]()
-    
-    // 异步获取食物分类，无需等待定位完成
-    msiteFoodTypes(this.geohash).then(types => {
-      if (types) {
-        this.foodTypes = types
-      }
-    }).catch(e => console.error('获取食物分类失败:', e))
-
-    this.getLocation()
-  },
-  onShow() {
-    // 页面显示时，如果还没获取到定位并且没有正在获取，则重试获取
-    if (!this.geohash && this.msiteTitle !== '正在定位...') {
-      this.getLocation()
-    }
+    const cityInfo = await cityGuess()
+    this.msiteTitle = cityInfo.name
+    uni.setNavigationBarTitle({ title: cityInfo.name + ' - 外卖' })
+    this.geohash = cityInfo.latitude + ',' + cityInfo.longitude
+    this[RECORD_ADDRESS]({ latitude: cityInfo.latitude, longitude: cityInfo.longitude })
+    this[SAVE_GEOHASH](this.geohash)
+    const types = await msiteFoodTypes(this.geohash)
+    this.foodTypes = types
   },
   methods: {
     ...mapMutations([RECORD_ADDRESS, SAVE_GEOHASH, INIT_BUYCART]),
-    async getLocation() {
-      try {
-        this.msiteTitle = '正在定位...'
-        uni.setNavigationBarTitle({ title: '正在定位...' })
-        
-        // 检查并请求定位权限
-        const perm = await Geolocation.checkPermissions()
-        if (perm.location !== 'granted') {
-          await Geolocation.requestPermissions()
-        }
-
-        const position = await Geolocation.getCurrentPosition()
-        const latitude = position.coords.latitude
-        const longitude = position.coords.longitude
-        
-        this.geohash = latitude + ',' + longitude
-        this[RECORD_ADDRESS]({ latitude, longitude })
-        this[SAVE_GEOHASH](this.geohash)
-
-        const res = await uni.request({
-          url: `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=zh`
-        })
-        
-        const city = res.data?.city || res.data?.locality
-        if (city) {
-          this.msiteTitle = city
-          uni.setNavigationBarTitle({ title: city + ' - 外卖' })
-        } else {
-          this.msiteTitle = '定位失败'
-          uni.setNavigationBarTitle({ title: '定位失败' })
-        }
-      } catch (e) {
-        console.error('获取定位或城市失败:', e)
-        this.msiteTitle = '定位失败'
-        uni.setNavigationBarTitle({ title: '定位失败' })
-      }
-    },
     swiperChange(e) {
       this.currentPage = e.detail.current
     },
